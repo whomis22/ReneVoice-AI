@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Willow &amp; Thread Hair Studio · Example site by ReneVoice AI</title>
+<meta name="description" content="Example website for a made-up hair salon, built by ReneVoice AI to show the Starter package. Not a real business.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf6f2;--ink:#2b2220;--mute:#6f5f59;--rose:#b5546b;--sage:#7d8f7a;--card:#fff;--line:#eadfd8}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.1;margin:0 0 .5em}
+h2{font-size:clamp(28px,4.5vw,40px)}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding-left:20px;padding-right:20px}
+section{padding-top:64px;padding-bottom:64px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--rose);color:#fff;font-weight:700;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}
+.btn.line{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.demo{background:#111827;color:#fff;font-size:14px;text-align:center;padding:10px 16px}
+.demo a{color:#c4b5fd;font-weight:700}
+header nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;flex-wrap:wrap}
+.logo{font-family:Fraunces,serif;font-size:22px;font-weight:700;text-decoration:none}
+.logo span{color:var(--rose)}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;color:var(--mute)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:32px;padding-bottom:64px}
+.hero h1{font-size:clamp(38px,6vw,64px)}
+.hero p{font-size:18px;color:var(--mute);max-width:30em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.art{aspect-ratio:4/5;border-radius:200px 200px 24px 24px;background:radial-gradient(circle at 30% 25%,#f3c9cf 0 18%,transparent 19%),radial-gradient(circle at 75% 70%,#cfd8c8 0 22%,transparent 23%),linear-gradient(160deg,#e9b8a6,#b5546b);position:relative;overflow:hidden}
+.art::after{content:"";position:absolute;left:22%;right:22%;bottom:0;height:62%;background:#2b2220;border-radius:50% 50% 0 0/40% 40% 0 0;opacity:.85}
+.art::before{content:"";position:absolute;left:34%;width:32%;top:20%;aspect-ratio:1;border-radius:50%;background:#e7c2a8;z-index:1}
+.stars{margin-top:18px;color:var(--mute);font-size:15px}
+.stars b{color:var(--rose)}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:28px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.box h3{font-size:22px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.row span:last-child{font-weight:700;white-space:nowrap}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px;margin-top:28px}
+.face{aspect-ratio:1;width:min(100%,180px);border-radius:50%;margin-bottom:14px}
+.team p{color:var(--mute);margin:0}
+.quote{background:var(--sage);color:#fff}
+.quote blockquote{margin:0;font-family:Fraunces,serif;font-size:clamp(22px,3.4vw,32px);line-height:1.3;max-width:28em}
+.quote cite{display:block;margin-top:14px;font-style:normal;opacity:.85;font-family:Inter,sans-serif;font-size:16px}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.map{min-height:260px;border-radius:20px;background:#e8e2da;position:relative;overflow:hidden;background-image:linear-gradient(90deg,transparent 46%,#fff 46% 50%,transparent 50%),linear-gradient(0deg,transparent 58%,#fff 58% 62%,transparent 62%),linear-gradient(30deg,transparent 70%,#d7e0d2 70%)}
+.pin{position:absolute;left:48%;top:60%;transform:translate(-50%,-100%);background:var(--rose);color:#fff;padding:8px 12px;border-radius:12px;font-weight:700;font-size:14px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin:0 0 20px}
+dt{font-weight:700}dd{margin:0;color:var(--mute)}
+form{display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:14px}
+input,textarea,select{font:inherit;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);min-height:48px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:14px}
+.done{display:none;background:#eef5ec;color:#2f4a2c;border-radius:12px;padding:14px}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.social{display:flex;gap:16px;flex-wrap:wrap}
+.callbar{display:none}
+@media(max-width:780px){.hero,.visit{grid-template-columns:1fr}.art{max-width:360px;margin:0 auto;width:100%}
+ .callbar{display:flex;position:sticky;bottom:0;gap:8px;padding:10px;background:var(--bg);border-top:1px solid var(--line)}.callbar .btn{flex:1}}
+</style>
+</head>
+<body>
+<div class="demo">Example website for a made-up salon, built by <a href="../index.html">ReneVoice AI</a> to show our $320 Starter package.</div>
+<header class="wrap">
+ <nav>
+  <a class="logo" href="#top">Willow <span>&amp;</span> Thread</a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#team">Team</a></li><li><a href="#visit">Visit</a></li></ul>
+  <a class="btn" href="#book">Book now</a>
+ </nav>
+</header>
+<main id="top">
+ <section class="wrap hero" style="padding-top:24px">
+  <div>
+   <h1>Hair that feels like you, only better.</h1>
+   <p>A small, friendly studio for cuts, colour and balayage. We take our time, listen first and send you home with hair that's easy to style.</p>
+   <div class="cta"><a class="btn" href="#book">Book an appointment</a><a class="btn line" href="#services">See prices</a></div>
+   <p class="stars"><b>★★★★★</b> 4.9 from 212 Google reviews</p>
+  </div>
+  <div class="art" role="img" aria-label="Illustration of a woman with styled hair"></div>
+ </section>
+
+ <section id="services" style="background:#fff">
+  <div class="wrap">
+   <h2>Services and prices</h2>
+   <p style="color:var(--mute);margin:0">Every visit starts with a free consultation.</p>
+   <div class="menu">
+    <div class="box"><h3>Cuts</h3>
+     <div class="row"><span>Women's cut and blow-dry</span><span>$65</span></div>
+     <div class="row"><span>Men's cut</span><span>$38</span></div>
+     <div class="row"><span>Kids (under 12)</span><span>$25</span></div>
+     <div class="row"><span>Fringe trim</span><span>$10</span></div>
+    </div>
+    <div class="box"><h3>Colour</h3>
+     <div class="row"><span>Root touch-up</span><span>$70</span></div>
+     <div class="row"><span>Full colour</span><span>from $95</span></div>
+     <div class="row"><span>Balayage</span><span>from $160</span></div>
+     <div class="row"><span>Toner and gloss</span><span>$40</span></div>
+    </div>
+    <div class="box"><h3>Treatments</h3>
+     <div class="row"><span>Deep conditioning</span><span>$30</span></div>
+     <div class="row"><span>Keratin smoothing</span><span>from $180</span></div>
+     <div class="row"><span>Bridal trial</span><span>$85</span></div>
+     <div class="row"><span>Updo or event styling</span><span>$70</span></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="team" class="wrap">
+  <h2>Meet the team</h2>
+  <div class="team">
+   <div><div class="face" style="background:linear-gradient(150deg,#f3c9cf,#b5546b)"></div><h3>Maya</h3><p>Owner and colour specialist. 14 years behind the chair.</p></div>
+   <div><div class="face" style="background:linear-gradient(150deg,#dfe6d8,#7d8f7a)"></div><h3>Theo</h3><p>Precision cuts and short styles. Loves a big change.</p></div>
+   <div><div class="face" style="background:linear-gradient(150deg,#f1dcc4,#b07a4f)"></div><h3>Priya</h3><p>Curly hair expert and our bridal stylist.</p></div>
+  </div>
+ </section>
+
+ <section class="quote">
+  <div class="wrap">
+   <blockquote>"Maya fixed a colour disaster I'd lived with for a year. I finally love my hair again."</blockquote>
+   <cite>Jess R., Google review</cite>
+  </div>
+ </section>
+
+ <section id="visit" class="wrap">
+  <div class="visit">
+   <div>
+    <h2>Visit us</h2>
+    <dl>
+     <dt>Address</dt><dd>14 Mill Lane, Riverside</dd>
+     <dt>Mon</dt><dd>Closed</dd>
+     <dt>Tue–Fri</dt><dd>9am–7pm</dd>
+     <dt>Sat</dt><dd>9am–5pm</dd>
+     <dt>Sun</dt><dd>Closed</dd>
+    </dl>
+    <div class="map" role="img" aria-label="Map showing the salon on Mill Lane"><span class="pin">Willow &amp; Thread</span></div>
+   </div>
+   <div id="book">
+    <h2>Book or ask a question</h2>
+    <form id="f">
+     <div class="two"><label>Name<input required autocomplete="name"></label><label>Phone<input type="tel" required autocomplete="tel"></label></div>
+     <label>Service<select><option>Cut</option><option>Colour</option><option>Balayage</option><option>Treatment</option><option>Not sure</option></select></label>
+     <label>Preferred day and time<input placeholder="e.g. Saturday morning"></label>
+     <label>Anything we should know?<textarea rows="3"></textarea></label>
+     <button class="btn" type="submit">Request appointment</button>
+     <div class="done" role="status">Thanks! This is an example site, so nothing was sent. On a real site, the salon would get your request by email.</div>
+    </form>
+   </div>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="wrap">
+  <span>© 2026 Willow &amp; Thread Hair Studio (a made-up business)</span>
+  <span class="social"><a href="#top">Instagram</a><a href="#top">Facebook</a><a href="#top">Google reviews</a></span>
+ </div>
+</footer>
+<div class="callbar"><a class="btn line" href="#visit">Directions</a><a class="btn" href="#book">Book now</a></div>
+<script>
+document.getElementById("f").addEventListener("submit",e=>{e.preventDefault();e.target.querySelector(".done").style.display="block"});
+</script>
+</body>
+</html>
