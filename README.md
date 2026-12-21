@@ -4,6 +4,8 @@ The ReneVoice AI website. `index.html` is the homepage (the Studio style), `port
 
 ## Before going live
 
+The email is currently a temporary Gmail address (`22intheshade@gmail.com`). To change it, edit `email` in the `CONFIG` block of `styles/src/core.js` and run `python3 styles/build.py`.
+
 Open `styles/src/core.js` and fill in the `CONFIG` block at the top, then run `python3 styles/build.py` to rebuild `index.html`. (Quick option: edit the same `CONFIG` block inside `index.html` directly, but it will be overwritten the next time someone runs the build.)
 
 | Setting | What it is |
