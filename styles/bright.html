@@ -470,9 +470,9 @@ const fmt=v=>"$"+v.toLocaleString("en-US");
 
 const DATA={
  examples:[
-  {file:"cafe.html",name:"Ember Café",tag:"Café",url:"embercafe.com",desc:"Menu, opening hours, map and table enquiries on one fast page."},
-  {file:"salon.html",name:"Willow & Thread",tag:"Hair salon",url:"willowandthread.com",desc:"Services and prices, stylist profiles and booking requests."},
-  {file:"plumber.html",name:"BlueLine Plumbing",tag:"Plumber",url:"bluelineplumbing.com",desc:"Call-now buttons, service areas and quote requests."}
+  {file:"salon.html",name:"Maison Lune",tag:"Hair salon",url:"maisonlune.com",desc:"A soft, luxurious salon site with services, prices, stylists and booking."},
+  {file:"barber.html",name:"Northside Barber Co.",tag:"Barbershop",url:"northsidebarber.co",desc:"Bold and dark, with a scrolling photo reel, price list and walk-in times."},
+  {file:"cafe.html",name:"Little Fern Coffee",tag:"Café",url:"littlefern.coffee",desc:"Warm and playful, with the menu, opening hours, map and table bookings."}
  ],
  svcs:[
   ["web","Websites","From $320","Fast sites made for phones, designed and built for you. One page or ten, live in 7 to 21 days."],
@@ -602,7 +602,7 @@ const EX=DATA.examples;
 /* hero builder */
 $("tabs").innerHTML=EX.map((e,i)=>`<button data-i="${i}" class="${i?"":"on"}">${e.tag}</button>`).join("");
 $("view").insertAdjacentHTML("afterbegin",EX.map((e,i)=>frame(e).replace('class="screen"',`class="screen${i?"":" on"}"`)).join(""));
-const words=["salon's","café's","barber's","studio's","shop's","clinic's"];
+const words=["salon's","barber's","café's","studio's","shop's","clinic's"];
 $("rot").innerHTML=words.map((w,i)=>`<span class="${i?"":"on"}">${w}</span>`).join("");
 const cols=["#ece6ff","#ffe4dc","#d3f4e4","#ffeaa8","#dcebff"];
 const pl=DATA.trades.map((t,i)=>`<span style="background:${cols[i%5]}">${t}</span>`).join("");

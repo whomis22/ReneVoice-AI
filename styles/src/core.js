@@ -17,9 +17,9 @@ const fmt=v=>"$"+v.toLocaleString("en-US");
 
 const DATA={
  examples:[
-  {file:"cafe.html",name:"Ember Café",tag:"Café",url:"embercafe.com",desc:"Menu, opening hours, map and table enquiries on one fast page."},
-  {file:"salon.html",name:"Willow & Thread",tag:"Hair salon",url:"willowandthread.com",desc:"Services and prices, stylist profiles and booking requests."},
-  {file:"plumber.html",name:"BlueLine Plumbing",tag:"Plumber",url:"bluelineplumbing.com",desc:"Call-now buttons, service areas and quote requests."}
+  {file:"salon.html",name:"Maison Lune",tag:"Hair salon",url:"maisonlune.com",desc:"A soft, luxurious salon site with services, prices, stylists and booking."},
+  {file:"barber.html",name:"Northside Barber Co.",tag:"Barbershop",url:"northsidebarber.co",desc:"Bold and dark, with a scrolling photo reel, price list and walk-in times."},
+  {file:"cafe.html",name:"Little Fern Coffee",tag:"Café",url:"littlefern.coffee",desc:"Warm and playful, with the menu, opening hours, map and table bookings."}
  ],
  svcs:[
   ["web","Websites","From $320","Fast sites made for phones, designed and built for you. One page or ten, live in 7 to 21 days."],

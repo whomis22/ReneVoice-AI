@@ -376,7 +376,7 @@ footer{background:var(--plum);color:#a79fbb;padding:0 0 40px;font-size:14px}
 {
 {{CORE}}
 const EX=DATA.examples;
-const hero=EX[0];
+const hero=EX.find(e=>/caf/i.test(e.tag))||EX[0];
 $("zurl").textContent=hero.url;$("zslot").innerHTML=frame(hero);
 const salon=EX.find(e=>/salon/i.test(e.tag))||EX[1];
 $("banew").innerHTML=frame(salon);

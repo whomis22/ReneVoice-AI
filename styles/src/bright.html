@@ -456,7 +456,7 @@ const EX=DATA.examples;
 /* hero builder */
 $("tabs").innerHTML=EX.map((e,i)=>`<button data-i="${i}" class="${i?"":"on"}">${e.tag}</button>`).join("");
 $("view").insertAdjacentHTML("afterbegin",EX.map((e,i)=>frame(e).replace('class="screen"',`class="screen${i?"":" on"}"`)).join(""));
-const words=["salon's","café's","barber's","studio's","shop's","clinic's"];
+const words=["salon's","barber's","café's","studio's","shop's","clinic's"];
 $("rot").innerHTML=words.map((w,i)=>`<span class="${i?"":"on"}">${w}</span>`).join("");
 const cols=["#ece6ff","#ffe4dc","#d3f4e4","#ffeaa8","#dcebff"];
 const pl=DATA.trades.map((t,i)=>`<span style="background:${cols[i%5]}">${t}</span>`).join("");
