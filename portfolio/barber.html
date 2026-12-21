@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northside Barber Co. · Example site by ReneVoice AI</title>
+<meta name="description" content="Example website for a made-up barbershop, designed and built by ReneVoice AI. Not a real business.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0d0b;--bg2:#171512;--bone:#ede6da;--dim:#a39a8c;--brass:#c9a36a;--line:rgba(237,230,218,.14);--ease:cubic-bezier(.16,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--bone);font:16px/1.6 "Inter Tight",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding-left:28px;padding-right:28px}
+h1,h2,h3,.disp{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;letter-spacing:.005em;margin:0}
+h2{font-size:clamp(52px,8vw,128px)}
+.brass{color:var(--brass)}
+.tag{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--brass);display:flex;align-items:center;gap:12px}
+.tag::before{content:"";width:28px;height:1px;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;background:var(--brass);color:#14110c;font:700 14px "Inter Tight",sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;transition:color .35s}
+.btn::after{content:"";position:absolute;inset:0;background:var(--bone);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease);z-index:-1}
+.btn:hover::after{transform:scaleX(1);transform-origin:left}
+.btn.out{background:transparent;color:var(--bone);box-shadow:inset 0 0 0 1.5px rgba(237,230,218,.5)}
+.btn.out:hover{color:#14110c}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+
+.demo{background:var(--brass);color:#14110c;font-size:12.5px;font-weight:600;text-align:center;padding:7px 16px;letter-spacing:.03em;position:relative;z-index:30}
+.demo a{color:#14110c}
+
+header{position:absolute;left:0;right:0;z-index:20}
+header.fix{position:fixed;top:0;background:rgba(14,13,11,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);animation:drop .5s var(--ease)}
+@keyframes drop{from{transform:translateY(-100%)}}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:80px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo .disp{font-size:26px;letter-spacing:.04em}
+.logo small{display:block;font-size:10px;letter-spacing:.3em;color:var(--dim);font-weight:600;margin-top:2px}
+.pole{width:12px;height:36px;border-radius:6px;background:repeating-linear-gradient(135deg,var(--bone) 0 6px,#b4412f 6px 12px,var(--bone) 12px 18px,#2f4a7a 18px 24px);background-size:100% 48px;animation:pole 1.6s linear infinite;box-shadow:inset 0 0 0 2px rgba(0,0,0,.2)}
+@keyframes pole{to{background-position:0 48px}}
+.links{display:flex;gap:36px;list-style:none;margin:0;padding:0;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.links a{text-decoration:none;opacity:.75;transition:opacity .3s}.links a:hover{opacity:1}
+nav .btn{min-height:46px;padding:0 20px}
+
+/* hero */
+.hero{position:relative;min-height:clamp(640px,100svh,960px);display:flex;align-items:flex-end;overflow:hidden}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;transform:scale(1.25);animation:kb 2.6s var(--ease) forwards;will-change:transform}
+@keyframes kb{to{transform:scale(1.04)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,13,11,.55) 0%,rgba(14,13,11,.2) 35%,rgba(14,13,11,.92) 88%,var(--bg) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:64px}
+.hero h1{font-size:clamp(72px,12.5vw,200px);line-height:.86}
+.ln{display:block;overflow:hidden}
+.ln span{display:inline-block;transform:translateY(110%) skewY(6deg);animation:up 1.1s var(--ease) forwards}
+.ln:nth-child(2) span{animation-delay:.12s}.ln:nth-child(3) span{animation-delay:.24s}
+@keyframes up{to{transform:none}}
+.outline{color:transparent;-webkit-text-stroke:2px var(--bone)}
+.herorow{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-top:34px}
+.herorow p{max-width:30em;color:#cfc6b8;font-size:18px;margin:0 0 22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;margin-bottom:18px}
+.status i{width:9px;height:9px;border-radius:50%;background:#7fbf6a;animation:blink 1.6s infinite}
+.status.closed i{background:#c8553f;animation:none}
+@keyframes blink{50%{opacity:.3}}
+.op{opacity:0;transform:translateY(20px);animation:op .9s var(--ease) .6s forwards}.op.d{animation-delay:.8s}
+@keyframes op{to{opacity:1;transform:none}}
+.badge{position:absolute;right:28px;top:120px;width:150px;height:150px;z-index:3;opacity:0;animation:op 1s var(--ease) 1s forwards}
+.badge svg{width:100%;height:100%}
+.badge .ring{animation:rot 18s linear infinite;transform-origin:50% 50%}
+@keyframes rot{to{transform:rotate(360deg)}}
+
+/* ticker */
+.ticker{background:var(--brass);color:#14110c;transform:rotate(-2deg);margin:-10px -20px 0;padding:18px 0;overflow:hidden;position:relative;z-index:4}
+.ticker .tr{display:flex;width:max-content;animation:tick 26s linear infinite}
+.ticker span{font-family:Anton,sans-serif;font-size:34px;text-transform:uppercase;padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:52px}
+.ticker span::after{content:"";width:14px;height:14px;background:#14110c;transform:rotate(45deg)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+section{padding-top:130px;padding-bottom:130px}
+.rv{opacity:0;transform:translateY(50px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
+
+/* about */
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}
+.about p{color:var(--dim);font-size:18px;max-width:34em}
+.stats{display:flex;gap:44px;flex-wrap:wrap;margin-top:36px}
+.stats b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:56px;line-height:1;color:var(--bone)}
+.stats span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.about figure{margin:0;position:relative;height:600px;overflow:hidden}
+.about figure img{width:100%;height:120%;object-fit:cover;will-change:transform}
+.about figure figcaption{position:absolute;left:0;bottom:0;background:var(--bg);padding:14px 20px 0 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+
+/* menu */
+#menu{background:var(--bg2)}
+.mhead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:60px}
+.mhead p{color:var(--dim);max-width:24em;margin:0}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:0 70px}
+.item{display:flex;align-items:baseline;gap:14px;padding:26px 0;border-bottom:1px solid var(--line);position:relative}
+.item::before{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--brass);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
+.item:hover::before{transform:scaleX(1)}
+.item h3{font-size:30px;letter-spacing:.02em;transition:color .3s}
+.item:hover h3{color:var(--brass)}
+.item small{display:block;font-family:"Inter Tight",sans-serif;text-transform:none;font-size:14.5px;color:var(--dim);margin-top:8px;letter-spacing:0;line-height:1.4}
+.item .dots{flex:1;border-bottom:2px dotted rgba(237,230,218,.25);transform:translateY(-8px)}
+.item .p{font-family:Anton,sans-serif;font-size:30px}
+.item .min{font-size:12px;letter-spacing:.12em;color:var(--dim);margin-left:6px;font-family:"Inter Tight";vertical-align:middle}
+
+/* horizontal gallery */
+.hs{position:relative;height:320vh;padding:0}
+.hs .stick{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.hs .head{width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:36px}
+.prog{width:180px;height:2px;background:var(--line);position:relative}
+.prog i{position:absolute;inset:0;background:var(--brass);transform-origin:left;transform:scaleX(0)}
+.htrack{display:flex;gap:22px;padding-left:28px;will-change:transform}
+.htrack figure{margin:0;flex:0 0 auto;height:min(60vh,560px);position:relative;overflow:hidden}
+.htrack figure:nth-child(odd){aspect-ratio:4/5}.htrack figure:nth-child(even){aspect-ratio:5/4;align-self:flex-end}
+.htrack img{width:100%;height:100%;object-fit:cover;filter:grayscale(.85) contrast(1.05);transition:filter .7s,transform 1s var(--ease)}
+.htrack figure:hover img{filter:none;transform:scale(1.04)}
+.htrack figcaption{position:absolute;left:16px;bottom:14px;font-family:Anton,sans-serif;font-size:24px;text-transform:uppercase;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.htrack .end{display:flex;align-items:center;justify-content:center;aspect-ratio:auto!important;width:360px;align-self:center!important;height:auto}
+
+/* barbers */
+.crew{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:60px}
+.card{position:relative;height:520px;overflow:hidden;background:#000}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease),opacity .6s;opacity:.85}
+.card:hover img{transform:scale(1.06);opacity:.55}
+.card .info{position:absolute;left:0;right:0;bottom:0;padding:26px;background:linear-gradient(transparent,rgba(14,13,11,.95))}
+.card h3{font-size:44px}
+.card .role{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);font-weight:600}
+.card .more{max-height:0;overflow:hidden;opacity:0;transition:max-height .7s var(--ease),opacity .5s,margin .5s;color:#d8cfc1;font-size:15px}
+.card:hover .more,.card:focus-within .more{max-height:120px;opacity:1;margin-top:10px}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.rev{border:1px solid var(--line);padding:30px;transition:border-color .4s,transform .6s var(--ease)}
+.rev:hover{border-color:var(--brass);transform:translateY(-6px)}
+.rev .st{color:var(--brass);letter-spacing:4px}
+.rev p{font-size:19px;line-height:1.45;margin:16px 0 22px}
+.rev span{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+
+/* book */
+#book{background:var(--bone);color:#14110c}
+#book .tag{color:#8a6a3a}
+.bk{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:12px 28px;margin:34px 0;font-size:16px}
+.info dt{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px;padding-top:2px}
+.info dd{margin:0;color:#4a4339}
+.map{position:relative;height:260px;background:#d9d0c2;overflow:hidden}
+.map svg{width:100%;height:100%}
+.mp{position:absolute;left:44%;top:52%;transform:translate(-50%,-100%);text-align:center}
+.mp b{display:block;background:#14110c;color:var(--bone);font:700 12px "Inter Tight";letter-spacing:.14em;text-transform:uppercase;padding:9px 14px}
+.mp::after{content:"";display:block;width:0;height:0;margin:0 auto;border:8px solid transparent;border-top-color:#14110c}
+form{display:grid;gap:22px}
+.step{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#8a6a3a;margin:0 0 12px}
+.pick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pick input,.times input{position:absolute;opacity:0;pointer-events:none}
+.pick label{border:1.5px solid rgba(20,17,12,.2);padding:14px;cursor:pointer;transition:all .3s var(--ease);font-weight:600}
+.pick label small{display:block;font-weight:400;color:#6b6255;font-size:13px}
+.pick input:checked+label{background:#14110c;color:var(--bone);border-color:#14110c}
+.pick input:checked+label small{color:var(--brass)}
+.times{display:flex;flex-wrap:wrap;gap:8px}
+.times label{border:1.5px solid rgba(20,17,12,.2);padding:10px 16px;cursor:pointer;font-weight:600;font-size:14px;transition:all .3s}
+.times input:checked+label{background:var(--brass);border-color:var(--brass)}
+.pick input:focus-visible+label,.times input:focus-visible+label{outline:2px solid #14110c;outline-offset:2px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+input[type=text],input[type=tel],select{width:100%;font:inherit;font-size:16px;padding:15px 16px;border:1.5px solid rgba(20,17,12,.2);background:#f7f2ea;color:#14110c;border-radius:0;outline:0;transition:border-color .3s}
+input[type=text]:focus,input[type=tel]:focus{border-color:#14110c}
+.lbl{display:grid;gap:6px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+#book .btn{background:#14110c;color:var(--bone)}
+#book .btn::after{background:var(--brass)}
+#book .btn:hover{color:#14110c}
+.done{display:none;background:#14110c;color:var(--bone);padding:16px;font-size:15px}
+
+footer{padding:90px 0 40px;overflow:hidden}
+.huge{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(64px,13.5vw,220px);line-height:.85;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(237,230,218,.35)}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:44px;padding-top:24px;border-top:1px solid var(--line);font-size:14px;color:var(--dim)}
+.foot nav{height:auto;gap:24px;justify-content:flex-start}
+.foot a{text-decoration:none}.foot a:hover{color:var(--bone)}
+.mbar{display:none}
+
+@media(max-width:900px){
+ .wrap{padding-left:20px;padding-right:20px}
+ .links,nav .btn{display:none}
+ nav{height:68px}
+ .hero{min-height:clamp(560px,calc(100svh - 30px),820px)}
+ .hero .wrap{padding-bottom:40px}
+ .hero h1{font-size:clamp(54px,18.4vw,110px)}
+ .cta .btn{padding:0 12px;letter-spacing:.08em;font-size:13px}
+ .herorow{margin-top:24px}
+ .herorow p{font-size:16.5px;margin-bottom:18px}
+ .cta{width:100%}.cta .btn{flex:1}
+ .badge{width:96px;height:96px;right:16px;top:84px}
+ .ticker span{font-size:26px}
+ section{padding-top:90px;padding-bottom:90px}
+ .about,.bk{grid-template-columns:1fr;gap:44px}
+ .about figure{height:420px}
+ .stats{gap:28px}.stats b{font-size:44px}
+ .menu{grid-template-columns:1fr}
+ .item h3{font-size:24px}.item .p{font-size:24px}
+ .hs{height:auto;padding-top:90px;padding-bottom:90px}
+ .hs .stick{position:static;height:auto}
+ .htrack{overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 8px;scrollbar-width:none;transform:none!important}
+ .htrack::-webkit-scrollbar{display:none}
+ .htrack figure{height:420px;scroll-snap-align:center}
+ .htrack figure:nth-child(even){align-self:auto}
+ .htrack img{filter:none}
+ .htrack .end{display:none}
+ .prog{display:none}
+ .crew,.revs{grid-template-columns:1fr}
+ .card{height:440px}
+ .card .more{max-height:none;opacity:1;margin-top:8px}
+ .pick{grid-template-columns:1fr}
+ .row2{grid-template-columns:1fr}
+ .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:25;transform:translateY(100%);transition:transform .5s var(--ease)}
+ .mbar.show{transform:none}
+ .mbar a{flex:1;min-height:58px}
+ .mbar .out{background:var(--bg);box-shadow:none;border-top:1px solid var(--line)}
+ footer{padding-bottom:100px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+ .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="demo">Example site for a made-up barbershop · by <a href="../index.html" target="_top">ReneVoice AI</a></div>
+
+<header id="hdr">
+ <div class="wrap">
+  <nav aria-label="Main">
+   <a class="logo" href="#top"><span class="pole" aria-hidden="true"></span><span><span class="disp">Northside</span><small>BARBER CO.</small></span></a>
+   <ul class="links"><li><a href="#menu">Prices</a></li><li><a href="#work">Work</a></li><li><a href="#crew">Barbers</a></li><li><a href="#book">Visit</a></li></ul>
+   <a class="btn" href="#book">Book a chair</a>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="bg"><img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1800&q=72&auto=format&fit=crop" srcset="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=800&q=70&auto=format&fit=crop 800w,https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=1800&q=72&auto=format&fit=crop 1800w" sizes="100vw" alt="Inside the barbershop: brick walls, warm pendant lights and three leather barber chairs" id="heroImg"></div>
+  <div class="badge" aria-hidden="true"><svg viewBox="0 0 160 160"><defs><path id="cp" d="M80,80 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0"/></defs><circle cx="80" cy="80" r="78" fill="#0e0d0b" stroke="#c9a36a" stroke-width="1.5"/><g class="ring"><text font-family="Inter Tight" font-weight="700" font-size="12.5" letter-spacing="4.2" fill="#ede6da"><textPath href="#cp">WALK-INS WELCOME · EST. 2014 · </textPath></text></g><g transform="translate(80 80)" fill="none" stroke="#c9a36a" stroke-width="3" stroke-linecap="round"><circle cx="-10" cy="16" r="7"/><circle cx="10" cy="16" r="7"/><path d="M-6 10 L12 -22 M6 10 L-12 -22"/></g></svg></div>
+  <div class="wrap">
+   <div class="status op"><i></i><span>Walk-ins welcome · Mon–Sat</span></div>
+   <h1><span class="ln"><span>Sharp cuts.</span></span><span class="ln"><span class="outline">Good chat.</span></span><span class="ln"><span class="brass">No fuss.</span></span></h1>
+   <div class="herorow">
+    <p class="op">Skin fades, classic scissor cuts and hot towel shaves in the heart of Northside. Book online in 30 seconds, or just walk in.</p>
+    <div class="cta op d"><a class="btn" href="#book">Book your chair</a><a class="btn out" href="#menu">See prices</a></div>
+   </div>
+  </div>
+ </div>
+
+ <div class="ticker" aria-hidden="true"><div class="tr">
+  <span>Skin fades</span><span>Beard sculpting</span><span>Hot towel shaves</span><span>Kids' cuts</span><span>Line-ups</span><span>Skin fades</span><span>Beard sculpting</span><span>Hot towel shaves</span><span>Kids' cuts</span><span>Line-ups</span>
+ </div></div>
+
+ <section class="wrap about" id="about">
+  <div>
+   <p class="tag rv">The shop</p>
+   <h2 class="rv d1" style="margin:20px 0 30px">A proper<br><span class="brass">barbershop.</span></h2>
+   <p class="rv d2">Three chairs, good music and barbers who actually listen. No upselling, no rushing, just a sharp cut and a cold drink while you wait. Every cut finishes with a hot towel and a straight-razor neck shave.</p>
+   <div class="stats rv d3"><div><b data-count="3">3</b><span>Chairs</span></div><div><b data-count="2014">2014</b><span>Since</span></div><div><b data-count="30">30</b><span>Min avg. cut</span></div></div>
+  </div>
+  <figure class="rv d1"><img id="parImg" loading="lazy" src="https://images.unsplash.com/photo-1592647420148-bfcc177e2117?w=1000&q=72&auto=format&fit=crop" alt="Vintage red leather barber chair surrounded by framed pictures"><figcaption>Chair no. 2</figcaption></figure>
+ </section>
+
+ <section id="menu">
+  <div class="wrap">
+   <div class="mhead">
+    <div><p class="tag rv">The menu</p><h2 class="rv d1" style="margin-top:20px">Prices</h2></div>
+    <p class="rv d2">Card or cash. Every service includes a hot towel finish.</p>
+   </div>
+   <div class="menu">
+    <div class="item rv"><div><h3>Skin fade</h3><small>Zero to blended, finished with scissors on top</small></div><span class="dots"></span><span class="p">$35</span></div>
+    <div class="item rv d1"><div><h3>Classic cut</h3><small>Scissor or clipper, washed and styled</small></div><span class="dots"></span><span class="p">$30</span></div>
+    <div class="item rv"><div><h3>Beard sculpt</h3><small>Shape, line-up and beard oil</small></div><span class="dots"></span><span class="p">$20</span></div>
+    <div class="item rv d1"><div><h3>Hot towel shave</h3><small>Straight razor, two towels, cold finish</small></div><span class="dots"></span><span class="p">$38</span></div>
+    <div class="item rv"><div><h3>Cut + beard</h3><small>The full works, our most booked service</small></div><span class="dots"></span><span class="p">$50</span></div>
+    <div class="item rv d1"><div><h3>Kids (under 12)</h3><small>Patient barbers, lollipop included</small></div><span class="dots"></span><span class="p">$22</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="hs" id="work">
+  <div class="stick">
+   <div class="wrap head"><div><p class="tag">The work</p><h2 style="margin-top:20px">Fresh off<br>the chair</h2></div><div class="prog" aria-hidden="true"><i id="prog"></i></div></div>
+   <div class="htrack" id="htrack">
+    <figure><img loading="lazy" src="https://images.unsplash.com/photo-1593702275687-f8b402bf1fb5?w=800&q=70&auto=format&fit=crop" alt="Barber cutting a textured crop with a mid fade"><figcaption>Textured crop</figcaption></figure>
+    <figure><img loading="lazy" src="https://images.unsplash.com/photo-1532710093739-9470acff878f?w=900&q=70&auto=format&fit=crop" alt="Beard being brushed after a trim"><figcaption>Beard sculpt</figcaption></figure>
+    <figure><img loading="lazy" src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=800&q=70&auto=format&fit=crop" alt="Barber detailing a fade and beard line"><figcaption>Line-up</figcaption></figure>
+    <figure><img loading="lazy" src="https://images.unsplash.com/photo-1596728325488-58c87691e9af?w=900&q=70&auto=format&fit=crop" alt="Straight razor shave on a reclined client"><figcaption>Hot towel shave</figcaption></figure>
+    <figure><img loading="lazy" src="https://images.unsplash.com/photo-1590540179852-2110a54f813a?w=800&q=70&auto=format&fit=crop" alt="Long hair combed back with a wooden comb"><figcaption>Slick back</figcaption></figure>
+    <figure><img loading="lazy" src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=900&q=70&auto=format&fit=crop" alt="Clippers, scissors and combs laid out on a dark wooden counter"><figcaption>The kit</figcaption></figure>
+    <figure class="end"><a class="btn" href="#book">Book yours</a></figure>
+   </div>
+  </div>
+ </section>
+
+ <section id="crew" class="wrap">
+  <p class="tag rv">The barbers</p>
+  <h2 class="rv d1" style="margin-top:20px">Pick your<br><span class="outline">barber</span></h2>
+  <div class="crew">
+   <article class="card rv" tabindex="0"><img loading="lazy" src="https://images.unsplash.com/photo-1567894340315-735d7c361db0?w=700&q=70&auto=format&fit=crop" alt="Marcus cutting a client's curly hair"><div class="info"><span class="role">Owner · 15 yrs</span><h3>Marcus</h3><p class="more">Fades, curls and textured hair. Opened Northside in 2014.</p></div></article>
+   <article class="card rv d1" tabindex="0"><img loading="lazy" src="https://images.unsplash.com/photo-1534297635766-a262cdcb8ee4?w=700&q=70&auto=format&fit=crop" alt="Dre clipping a young client's hair"><div class="info"><span class="role">Senior barber</span><h3>Dre</h3><p class="more">Classic cuts and kids. The calmest hands in the shop.</p></div></article>
+   <article class="card rv d2" tabindex="0"><img loading="lazy" src="https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?w=700&q=70&auto=format&fit=crop" alt="Sam finishing a cut in the shop"><div class="info"><span class="role">Barber</span><h3>Sam</h3><p class="more">Beards and hot towel shaves. Ask about the cold finish.</p></div></article>
+  </div>
+ </section>
+
+ <section class="wrap" style="padding-top:0">
+  <p class="tag rv">Word on the street</p>
+  <div class="revs">
+   <div class="rev rv"><div class="st">★★★★★</div><p>"Best fade I've had in years. Marcus took his time and it still looks clean two weeks later."</p><span>Jordan T. · Google</span></div>
+   <div class="rev rv d1"><div class="st">★★★★★</div><p>"Booked online in a minute, in the chair on time. Proper old-school shop vibe."</p><span>Alex P. · Google</span></div>
+   <div class="rev rv d2"><div class="st">★★★★★</div><p>"My son actually looks forward to haircuts now. Dre is brilliant with kids."</p><span>Nadia K. · Google</span></div>
+  </div>
+ </section>
+
+ <section id="book">
+  <div class="wrap bk">
+   <div class="info">
+    <p class="tag rv">Visit</p>
+    <h2 class="rv d1" style="margin-top:20px">Come<br>through.</h2>
+    <dl class="rv d2">
+     <dt>Address</dt><dd>208 Union Street, Northside</dd>
+     <dt>Mon–Fri</dt><dd>9am – 7pm (walk-ins until 6pm)</dd>
+     <dt>Sat</dt><dd>8am – 5pm</dd>
+     <dt>Sun</dt><dd>Closed</dd>
+     <dt>Phone</dt><dd><a href="tel:+15550100188">(555) 010-0188</a></dd>
+    </dl>
+    <div class="map rv d3" role="img" aria-label="Map showing the shop on Union Street">
+     <svg viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="260" fill="#d9d0c2"/><g stroke="#f2ece2" stroke-width="16"><path d="M0 140 H600"/><path d="M260 0 V260"/></g><g stroke="#f2ece2" stroke-width="7"><path d="M0 60 H600"/><path d="M0 215 H600"/><path d="M120 0 V260"/><path d="M420 0 V260"/><path d="M520 0 L600 90"/></g><g fill="#cbc1b1"><rect x="140" y="76" width="100" height="48"/><rect x="280" y="76" width="120" height="48"/><rect x="440" y="156" width="130" height="44"/><rect x="140" y="156" width="100" height="44"/><rect x="10" y="76" width="96" height="48"/></g><rect x="280" y="156" width="120" height="44" fill="#c9a36a"/></svg>
+     <div class="mp"><b>Northside Barber Co.</b></div>
+    </div>
+   </div>
+   <form id="f" class="rv d1" novalidate>
+    <div><p class="step">01 · Choose a barber</p>
+     <div class="pick">
+      <input type="radio" name="b" id="b1" checked><label for="b1">Anyone<small>First free chair</small></label>
+      <input type="radio" name="b" id="b2"><label for="b2">Marcus<small>Fades &amp; curls</small></label>
+      <input type="radio" name="b" id="b3"><label for="b3">Dre<small>Classic &amp; kids</small></label>
+     </div></div>
+    <div><p class="step">02 · Pick a time today</p>
+     <div class="times">
+      <input type="radio" name="t" id="t1"><label for="t1">10:30</label>
+      <input type="radio" name="t" id="t2" checked><label for="t2">12:00</label>
+      <input type="radio" name="t" id="t3"><label for="t3">1:30</label>
+      <input type="radio" name="t" id="t4"><label for="t4">3:00</label>
+      <input type="radio" name="t" id="t5"><label for="t5">4:30</label>
+     </div></div>
+    <div><p class="step">03 · Your details</p>
+     <div class="row2">
+      <label class="lbl">Name<input type="text" required autocomplete="name"></label>
+      <label class="lbl">Phone<input type="tel" required autocomplete="tel"></label>
+     </div></div>
+    <label class="lbl">Service<select><option>Skin fade · $35</option><option>Classic cut · $30</option><option>Cut + beard · $50</option><option>Hot towel shave · $38</option><option>Kids · $22</option></select></label>
+    <button class="btn" type="submit" style="justify-self:start">Confirm booking</button>
+    <div class="done" role="status">Booked! (Not really. This is an example site, so nothing was sent. On a real site you'd get a confirmation text.)</div>
+   </form>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="huge">Northside</div>
+  <div class="foot">
+   <span>© 2026 Northside Barber Co. · a made-up business · Photos from Unsplash</span>
+   <nav aria-label="Social"><a href="#top">Instagram</a><a href="#top">TikTok</a><a href="#top">Google reviews</a></nav>
+  </div>
+ </div>
+</footer>
+
+<div class="mbar" id="mbar"><a class="btn out" href="tel:+15550100188">Call</a><a class="btn" href="#book">Book a chair</a></div>
+
+<script>
+(()=>{
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const hdr=document.getElementById("hdr"),mbar=document.getElementById("mbar"),hs=document.querySelector(".hs"),tr=document.getElementById("htrack"),prog=document.getElementById("prog"),par=document.getElementById("parImg"),heroImg=document.getElementById("heroImg");
+let tick=false;
+function frame(){
+ const y=scrollY,vh=innerHeight;
+ hdr.classList.toggle("fix",y>vh*.9);mbar.classList.toggle("show",y>vh*.7);
+ if(!reduce){
+  if(y<vh)heroImg.style.translate=`0 ${y*.25}px`;
+  const r=par.parentElement.getBoundingClientRect();if(r.bottom>0&&r.top<vh)par.style.transform=`translateY(${(r.top/vh-.5)*-80-40}px)`;
+ }
+ if(innerWidth>900){
+  const r=hs.getBoundingClientRect(),total=hs.offsetHeight-vh,p=Math.min(1,Math.max(0,-r.top/total));
+  const max=tr.scrollWidth-innerWidth+28;tr.style.transform=`translateX(${-p*max}px)`;prog.style.transform=`scaleX(${p})`;
+ }
+ tick=false}
+addEventListener("scroll",()=>{if(!tick){tick=true;requestAnimationFrame(frame)}},{passive:true});addEventListener("resize",frame);frame();
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);
+ e.target.querySelectorAll("[data-count]").forEach(countUp)}}),{threshold:.15,rootMargin:"0px 0px -6% 0px"});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+function countUp(el){const to=+el.dataset.count,from=to>1000?to-12:0,t0=performance.now(),dur=reduce?0:1400;
+ (function s(t){const k=dur?Math.min(1,(t-t0)/dur):1,e=1-Math.pow(1-k,3);el.textContent=Math.round(from+(to-from)*e);if(k<1)requestAnimationFrame(s)})(t0)}
+
+
+document.getElementById("f").addEventListener("submit",e=>{e.preventDefault();e.target.querySelector(".done").style.display="block"});
+})();
+</script>
+</body>
+</html>

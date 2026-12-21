@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReneVoice AI · Websites for local businesses · Founded by Yana Elmi</title>
+<meta name="description" content="ReneVoice AI, founded by Yana Elmi, designs and builds fast websites for local businesses. Fixed prices from $320, live in 7 days.">
+<meta name="author" content="Yana Elmi">
+<meta name="theme-color" content="#f3efe8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%232b2140'/%3E%3Cg fill='%23f3efe8'%3E%3Crect x='8' y='13' width='2.6' height='6' rx='1.3'/%3E%3Crect x='12.5' y='9' width='2.6' height='14' rx='1.3'/%3E%3Crect x='17' y='7' width='2.6' height='18' rx='1.3'/%3E%3Crect x='21.5' y='11' width='2.6' height='10' rx='1.3'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"ReneVoice AI","founder":{"@type":"Person","name":"Yana Elmi","jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/yana22"]},"priceRange":"$320–$1,999","areaServed":"Worldwide"}</script>
+<style>
+:root{--bg:#f3efe8;--bg2:#ebe5db;--card:#fbf9f5;--ink:#1d1a22;--body:#57525e;--mu:#8a8490;--line:rgba(29,26,34,.12);--plum:#2b2140;--lilac:#cfc3ee;--clay:#c9805e;--e:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--body);font:400 17px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{margin:0;color:var(--ink);font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.015em;line-height:1.02}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--plum)}
+p{margin:0}a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+section{scroll-margin-top:80px}
+.lab{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:500;color:var(--mu);letter-spacing:.02em}
+.lab b{font-weight:500;color:var(--ink)}
+.lab::after{content:"";flex:0 0 60px;height:1px;background:var(--line)}
+.h2{font-size:clamp(44px,6vw,88px);margin-top:20px}
+.lead{font-size:19px;max-width:34em;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:12px;height:54px;padding:0 26px;border-radius:99px;font:500 16px/1 Inter,sans-serif;border:0;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;transition:color .5s var(--e)}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;transform:translateY(101%);transition:transform .6s var(--e)}
+.btn:hover::before{transform:none}
+.btn.primary{background:var(--plum);color:#fff}
+.btn.primary::before{background:#000}
+.btn.line{color:var(--ink);box-shadow:inset 0 0 0 1px rgba(29,26,34,.3)}
+.btn.line::before{background:var(--ink)}
+.btn.line:hover{color:#fff}
+.btn svg{width:16px;height:16px;transition:transform .5s var(--e)}
+.btn:hover svg{transform:translateX(4px)}
+.btn.sm{height:44px;padding:0 20px;font-size:15px}
+/* reveals */
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1.2s var(--e),transform 1.4s var(--e);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+[data-split] .w{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .12em;margin:0 -.04em -.12em}
+[data-split] .w>span{display:inline-block;transform:translateY(110%) rotate(3deg);transform-origin:0 100%;transition:transform 1.3s var(--e);transition-delay:calc(var(--i)*45ms + var(--d,0s))}
+[data-split].in .w>span{transform:none}
+.mask{clip-path:inset(14% 10% 14% 10% round 40px);opacity:0;transition:clip-path 1.6s var(--e),opacity 1s var(--e);transition-delay:var(--d,0s)}
+.mask.in{clip-path:inset(0 round 0);opacity:1}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:60;transition:transform .6s var(--e),background .4s}
+header.sc{background:rgba(243,239,232,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+header.hide{transform:translateY(-100%)}
+.nav{display:flex;align-items:center;height:78px;gap:36px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--ink);font-size:17px;letter-spacing:-.01em}
+.logo i{width:30px;height:30px;border-radius:50%;background:var(--plum);display:grid;place-items:center}
+.links{display:flex;gap:30px;margin-left:auto}
+.links a{font-size:15px;color:var(--body);position:relative}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--e)}
+.links a:hover::after{transform:scaleX(1);transform-origin:left}
+.burger{display:none;margin-left:auto;border:0;background:none;font:500 15px Inter;color:var(--ink);cursor:pointer;padding:10px 0}
+#mnav{position:fixed;inset:0;z-index:55;background:var(--plum);color:#f3efe8;padding:110px 32px 40px;display:flex;flex-direction:column;gap:4px;transform:translateY(-100%);transition:transform .8s var(--e)}
+.menu #mnav{transform:none}
+#mnav a{font-family:"Instrument Serif",serif;font-size:46px;line-height:1.15}
+#mnav .btn{margin-top:30px;align-self:flex-start;font-family:Inter;font-size:16px;background:#f3efe8;color:var(--plum)}
+.menu .burger{color:#fff;position:relative;z-index:61}
+
+/* hero */
+.hero{padding:150px 0 0}
+.htop{display:grid;grid-template-columns:1.5fr 1fr;gap:60px;align-items:end}
+h1{font-size:clamp(56px,9vw,144px);letter-spacing:-.03em;line-height:.92}
+.hside p{font-size:18px}
+.hside .btns{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.hmeta{display:flex;justify-content:space-between;gap:30px;margin-top:70px;padding:22px 0;border-top:1px solid var(--line);font-size:14px;color:var(--mu);flex-wrap:wrap}
+.hmeta b{color:var(--ink);font-weight:500}
+.hmeta a{color:var(--ink);border-bottom:1px solid var(--line)}
+.zoom{position:relative;margin:10px auto 0;width:var(--zw,82%);border-radius:var(--zr,28px);overflow:hidden;background:var(--plum);transition:none;will-change:width}
+.zoom .chrome{height:40px;display:flex;align-items:center;gap:8px;padding:0 18px;background:#1e1730}
+.zoom .chrome i{width:10px;height:10px;border-radius:50%;background:#4a3f61}
+.zoom .chrome span{margin:0 auto;font-size:12px;color:#a79fbb;padding:4px 18px;border-radius:99px;background:rgba(255,255,255,.06)}
+.screen{position:relative;overflow:hidden;background:#fff}
+.screen iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;pointer-events:none}
+.zoom .screen{height:min(76vh,720px)}
+
+/* before / after */
+.pad{padding:160px 0}
+.bagrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.ba{position:relative;height:540px;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(43,33,64,.45);cursor:ew-resize;user-select:none;touch-action:pan-y;--cut:50%}
+.ba .old,.ba .new{position:absolute;inset:0}
+.ba .new{clip-path:inset(0 0 0 var(--cut))}
+.ba .new .screen{position:absolute;inset:0}
+.old{background:#dcdcdc;font-family:"Times New Roman",serif;color:#333;padding:0}
+.old .ob{background:#2b5aa8;color:#fff;padding:12px 18px;font:bold 22px Arial,sans-serif;display:flex;justify-content:space-between;align-items:center}
+.old .ob small{font:12px Arial;text-decoration:underline}
+.old .om{display:grid;grid-template-columns:160px 1fr;gap:0;height:100%}
+.old .side{background:#c4c4c4;padding:14px;font:13px/2 Arial;color:#1a3d8a;text-decoration:underline}
+.old .main{padding:20px;font-size:15px}
+.old .main h4{font:bold 26px "Times New Roman";color:#b00;font-family:"Times New Roman";margin-bottom:10px}
+.old .main .img{width:100%;height:150px;background:repeating-linear-gradient(45deg,#bbb 0 10px,#c8c8c8 10px 20px);margin:14px 0;display:grid;place-items:center;font:12px Arial;color:#555}
+.old marquee,.old .mq{font:bold 14px Arial;color:#080;display:block;margin-top:8px}
+.ba .knob{position:absolute;top:0;bottom:0;left:var(--cut);width:2px;background:#fff;transform:translateX(-1px);z-index:3}
+.ba .knob::after{content:"";position:absolute;top:50%;left:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232b2140' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center/22px no-repeat;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.ba .tg{position:absolute;bottom:18px;z-index:2;font-size:13px;font-weight:500;padding:7px 13px;border-radius:99px;background:rgba(29,26,34,.75);color:#fff;backdrop-filter:blur(6px)}
+.ba .tg.l{left:18px}.ba .tg.r{right:18px;background:var(--plum)}
+
+/* stacking cards */
+.stack{margin-top:70px;display:grid;gap:0}
+.card{position:sticky;top:110px;margin-bottom:60px;border-radius:30px;background:var(--card);box-shadow:0 -1px 0 var(--line),0 30px 60px -40px rgba(43,33,64,.4);padding:26px;display:grid;grid-template-columns:.75fr 1.25fr;gap:40px;align-items:center;transform-origin:50% 0;transform:scale(var(--s,1));filter:brightness(var(--b,1));will-change:transform}
+.card .num{font-family:"Instrument Serif";font-size:88px;line-height:1;color:var(--lilac)}
+.card h3{font-size:clamp(36px,4vw,58px);margin-top:10px}
+.card p{margin-top:14px;max-width:26em}
+.card .tg{display:inline-block;margin-top:16px;font-size:13px;color:var(--mu);border:1px solid var(--line);border-radius:99px;padding:5px 12px}
+.card .go{display:inline-flex;align-items:center;gap:8px;margin-top:26px;font-weight:500;color:var(--ink);border-bottom:1px solid var(--ink);padding-bottom:2px}
+.card .pv{border-radius:18px;overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.card .pv .screen{height:min(440px,52vh)}
+.card .pv .bar{height:30px;background:var(--bg2);display:flex;align-items:center;gap:6px;padding:0 12px}
+.card .pv .bar i{width:8px;height:8px;border-radius:50%;background:rgba(29,26,34,.18)}
+
+/* services */
+.svc-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;margin-top:30px}
+.svc-wrap .stick{position:sticky;top:120px;align-self:start}
+.svcs{border-top:1px solid var(--line)}
+.svc{border-bottom:1px solid var(--line)}
+.svc button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:60px 1fr auto;align-items:center;gap:18px;width:100%;padding:28px 0;cursor:pointer}
+.svc .n{font-size:14px;color:var(--mu);font-variant-numeric:tabular-nums}
+.svc h3{font-size:clamp(30px,3.2vw,44px);transition:transform .6s var(--e),color .4s}
+.svc button:hover h3{transform:translateX(10px)}
+.svc .from{font-size:14px;color:var(--mu);white-space:nowrap}
+.svc .body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .7s var(--e)}
+.svc.open .body{grid-template-rows:1fr}
+.svc .body>div{overflow:hidden;padding-left:78px}
+.svc .body p{padding-bottom:30px;max-width:34em;font-size:17px}
+.svc.open h3{font-style:italic;color:var(--plum)}
+.soon{display:grid;grid-template-columns:60px 1fr;gap:18px;padding:28px 0;border-bottom:1px solid var(--line)}
+.soon .n{font-size:12px;color:var(--clay);font-weight:600;text-transform:uppercase;letter-spacing:.06em;padding-top:8px}
+.soon h4{font-size:26px}.soon p{font-size:15px;margin-top:4px}
+.soon .two-s{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+
+/* process */
+.proc{position:relative;margin-top:80px}
+.proc svg.path{position:absolute;left:0;top:28px;width:100%;height:60px;overflow:visible}
+.proc svg.path path{fill:none;stroke:var(--plum);stroke-width:1.5;stroke-dasharray:var(--len);stroke-dashoffset:var(--off,var(--len))}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;position:relative}
+.step .dot{width:56px;height:56px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 1px var(--plum);display:grid;place-items:center;font-family:"Instrument Serif";font-size:26px;color:var(--plum);transition:background .6s,color .6s}
+.step.on .dot{background:var(--plum);color:#fff}
+.step h3{font-size:34px;margin-top:28px}
+.step p{margin-top:10px;font-size:16px}
+
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:70px}
+.plan{border-radius:28px;padding:36px;background:var(--card);display:flex;flex-direction:column;box-shadow:0 0 0 1px var(--line);transition:transform .8s var(--e)}
+.plan:hover{transform:translateY(-6px)}
+.plan.pop{background:var(--plum);color:#cfc6e0;box-shadow:none}
+.plan .hd{display:flex;justify-content:space-between;align-items:baseline}
+.plan h3{font-size:38px}
+.plan.pop h3{color:#fff}
+.plan .badge{font-size:12px;font-weight:500;padding:5px 11px;border-radius:99px;background:var(--lilac);color:var(--plum)}
+.plan .price{font-family:"Instrument Serif";font-size:76px;line-height:1;color:var(--ink);margin-top:26px;letter-spacing:-.02em}
+.plan.pop .price{color:#fff}
+.plan .d{font-size:15px;margin-top:10px}
+.plan ul{list-style:none;padding:24px 0 0;margin:26px 0 32px;border-top:1px solid var(--line);display:grid;gap:12px;flex:1;align-content:start}
+.plan.pop ul{border-color:rgba(255,255,255,.15)}
+.plan li{padding-left:24px;position:relative;font-size:16px;color:var(--ink)}
+.plan.pop li{color:#fff}
+.plan li::before{content:"";position:absolute;left:2px;top:.65em;width:10px;height:1px;background:currentColor}
+.plan .btn{justify-content:center}
+.plan.pop .btn.primary{background:#f3efe8;color:var(--plum)}
+.plan.pop .btn.primary::before{background:#fff}
+.care{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:22px;margin-top:22px}
+.cc{border-radius:28px;padding:32px;background:var(--card);box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column}
+.cc.plus{background:var(--lilac);box-shadow:none}
+.cc h3{font-size:32px}
+.cc .amt{font-family:"Instrument Serif";font-size:52px;color:var(--ink);line-height:1;margin-top:10px}
+.cc .amt small{font-family:Inter;font-size:15px;color:var(--body)}
+.cc p{font-size:15px;margin-top:14px}
+.cc .sp{flex:1;min-height:22px}
+.cc .btn{align-self:flex-start}
+.promise{font-family:"Instrument Serif";font-size:26px!important;line-height:1.2;color:var(--plum)}
+.addons{list-style:none;padding:0;margin:14px 0 0}
+.addons li{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.addons li:last-child{border:0}.addons b{font-weight:500;color:var(--ink);white-space:nowrap}
+.terms{text-align:center;font-size:14px;color:var(--mu);max-width:780px;margin:34px auto 0}
+
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+.port{position:relative;aspect-ratio:4/5;border-radius:400px 400px 28px 28px;overflow:hidden;background:var(--plum)}
+.port .in-img{position:absolute;inset:-10% 0;background:radial-gradient(circle at 50% 35%,#5b4a85,var(--plum) 65%);display:grid;place-items:center;transform:translateY(var(--py,0))}
+.port .mono{font-family:"Instrument Serif";font-style:italic;font-size:clamp(110px,14vw,200px);color:#f3efe8}
+.port .cap{position:absolute;left:24px;bottom:22px;color:#f3efe8;font-size:14px}
+.port .cap b{display:block;font-family:"Instrument Serif";font-size:30px;font-weight:400}
+.quote{font-family:"Instrument Serif";font-size:clamp(32px,3.6vw,52px);line-height:1.12;color:var(--ink);margin-top:24px}
+.about .bio{font-size:18px;margin-top:26px;max-width:32em}
+.about .btns{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
+
+/* faq */
+.faqgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:26px 50px 26px 0;font-family:"Instrument Serif";font-size:clamp(24px,2.4vw,30px);color:var(--ink);position:relative;line-height:1.2}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:translateY(-70%) rotate(45deg);transition:transform .6s var(--e)}
+details[open] summary::after{transform:translateY(-20%) rotate(-135deg)}
+.ans{display:grid;grid-template-rows:0fr;transition:grid-template-rows .7s var(--e)}
+details[open] .ans{grid-template-rows:1fr}
+.ans p{overflow:hidden;padding-right:40px}
+details[open] .ans p{padding-bottom:26px}
+
+/* contact */
+.contact{background:var(--plum);color:#cfc6e0;padding:150px 0 120px;border-radius:40px 40px 0 0}
+.contact h2{color:#f3efe8}.contact h2 em{color:var(--lilac)}
+.contact .lab{color:#a79fbb}.contact .lab::after{background:rgba(255,255,255,.15)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.cl{margin-top:40px;display:grid;gap:0}
+.cl div{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-top:1px solid rgba(255,255,255,.14);font-size:16px}
+.cl span{color:#a79fbb}.cl a{color:#fff;border-bottom:1px solid rgba(255,255,255,.3)}
+.fcard{background:#f3efe8;border-radius:28px;padding:38px;color:var(--body)}
+.fcard h3{font-size:36px}
+form{display:grid;gap:16px;margin-top:22px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-size:13px;font-weight:500;color:var(--ink)}
+input,select,textarea{font:400 16px/1.4 Inter,sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:1px solid rgba(29,26,34,.25);border-radius:0;padding:10px 0;width:100%;transition:border-color .3s}
+select{appearance:auto}
+textarea{resize:vertical;min-height:80px}
+input:focus,select:focus,textarea:focus{outline:0;border-bottom-color:var(--plum);box-shadow:0 1px 0 var(--plum)}
+.hp{position:absolute;left:-9999px}
+.fend{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.fine{font-size:13px;color:var(--mu)}
+#done{border-radius:12px;padding:12px 14px;font-size:14px}#done.ok{background:#e4efe6;color:#1f5c33}#done.err{background:#f6e1dc;color:#8a2c1c}
+footer{background:var(--plum);color:#a79fbb;padding:0 0 40px;font-size:14px}
+.fbig{font-family:"Instrument Serif";font-style:italic;font-size:clamp(64px,13vw,200px);color:#f3efe8;line-height:.9;padding:60px 0 50px;border-top:1px solid rgba(255,255,255,.14)}
+.frow{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.frow nav{display:flex;gap:22px;flex-wrap:wrap}
+.frow a:hover{color:#fff}
+
+@media (max-width:1020px){
+ .links,.hcta{display:none}.burger{display:block}
+ .htop,.bagrid,.svc-wrap,.about,.faqgrid,.cgrid{grid-template-columns:1fr;gap:40px}
+ .svc-wrap .stick{position:static}
+ .card{grid-template-columns:1fr;gap:22px}
+ .steps{grid-template-columns:1fr 1fr;row-gap:50px}.proc svg.path{display:none}
+ .plans,.care{grid-template-columns:1fr;max-width:580px;margin-left:auto;margin-right:auto}.care .plus{order:-1}
+ .port{max-width:420px}
+}
+@media (max-width:640px){
+ body{font-size:16px}
+ .wrap{padding:0 20px}
+ .hero{padding-top:120px}
+ .hmeta{margin-top:40px}
+ .zoom .screen{height:420px}
+ .pad{padding:100px 0}
+ .ba{height:420px}
+ .old .om{grid-template-columns:90px 1fr}
+ .card{top:80px;padding:18px;border-radius:24px}.card .num{font-size:60px}.card .pv .screen{height:230px}
+ .svc button{grid-template-columns:36px 1fr;padding:22px 0}.svc .from{grid-column:2}
+ .svc .body>div{padding-left:54px}
+ .soon{grid-template-columns:1fr}.soon .two-s{grid-template-columns:1fr;gap:16px}
+ .steps{grid-template-columns:1fr}
+ .two{grid-template-columns:1fr}
+ .fcard{padding:26px}
+ .contact{padding:110px 0 90px;border-radius:28px 28px 0 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}[data-split] .w>span{transform:none}.mask{clip-path:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ar" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="bars" viewBox="0 0 18 18"><g fill="#f3efe8"><rect x="2" y="7" width="2.2" height="4" rx="1.1"/><rect x="6" y="4" width="2.2" height="10" rx="1.1"/><rect x="10" y="2" width="2.2" height="14" rx="1.1"/><rect x="14" y="5.5" width="2.2" height="7" rx="1.1"/></g></symbol></svg>
+<header id="hdr"><div class="wrap nav">
+ <a class="logo" href="#top"><i><svg width="16" height="16"><use href="#bars"/></svg></i>ReneVoice AI</a>
+ <nav class="links" aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
+ <a class="btn primary sm hcta" href="#contact">Free mockup <svg><use href="#ar"/></svg></a>
+ <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav">Menu</button>
+</div></header>
+<nav id="mnav" aria-label="Mobile"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#faq">FAQ</a><a class="btn" href="#contact">Get a free mockup</a></nav>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div class="htop">
+   <h1 data-split>Beautiful websites for <em>local</em> businesses.</h1>
+   <div class="hside rv" style="--d:.6s">
+    <p>ReneVoice AI designs calm, fast, thoughtful websites that make small businesses look as good as they are. Fixed prices from $320, live in 7 days.</p>
+    <div class="btns"><a class="btn primary" href="#contact">Get a free mockup <svg><use href="#ar"/></svg></a><a class="btn line" href="#work">View work</a></div>
+   </div>
+  </div>
+  <div class="hmeta rv" style="--d:.8s"><span>Studio of <a data-cfg="li" href="#about">Yana Elmi</a>, founder</span><span><b>Websites</b> · SEO · Copywriting · Booking · Care plans</span><span>Working with businesses worldwide</span></div>
+ </div>
+ <div class="zoom mask" data-io id="zoom" style="--d:.4s" aria-hidden="true"><div class="chrome"><i></i><i></i><i></i><span id="zurl"></span></div><div id="zslot"></div></div>
+</section>
+
+<section class="pad" id="change">
+ <div class="wrap bagrid">
+  <div>
+   <div class="lab"><b>01</b> The difference</div>
+   <h2 class="h2" data-split>Drag to see what <em>changes.</em></h2>
+   <p class="lead rv">Most local businesses are judged by their website before anyone walks in. We turn a dated page into one that feels current, loads fast and makes booking easy.</p>
+  </div>
+  <div class="ba rv" id="ba" role="slider" aria-label="Compare an old website with a ReneVoice website" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
+   <div class="old" aria-hidden="true"><div class="ob">Welcome To Our Salon!!! <small>Home | Prices | Contact</small></div><div class="om"><div class="side">Home<br>About us<br>Prices<br>Gallery<br>Guestbook<br>Links</div><div class="main"><h4>Best Hair In Town</h4>We are a hair salon. Please call us for an appointment during opening hours. Prices on request.<div class="img">photo coming soon</div><span class="mq">*** NEW: we now accept cards! ***</span>Last updated: 2014</div></div></div>
+   <div class="new" id="banew"></div>
+   <span class="tg l">Before</span><span class="tg r">With ReneVoice</span>
+   <span class="knob"></span>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="work" style="padding-top:20px">
+ <div class="wrap">
+  <div class="lab"><b>02</b> Selected work</div>
+  <h2 class="h2" data-split>Example sites, <em>made with care.</em></h2>
+  <div class="stack" id="stack"></div>
+ </div>
+</section>
+
+<section class="pad" id="services" style="padding-top:40px">
+ <div class="wrap svc-wrap">
+  <div class="stick"><div class="lab"><b>03</b> Services</div><h2 class="h2" data-split>What we <em>do.</em></h2><p class="lead rv">Start with a website and add what helps you most. Every service has a clear, fixed price.</p></div>
+  <div><div class="svcs" id="svcs"></div><div class="soon rv"><span class="n">Soon</span><div class="two-s"><div><h4 id="s1h"></h4><p id="s1p"></p></div><div><h4 id="s2h"></h4><p id="s2p"></p></div></div></div></div>
+ </div>
+</section>
+
+<section class="pad" id="process" style="padding-top:40px">
+ <div class="wrap">
+  <div class="lab"><b>04</b> Process</div>
+  <h2 class="h2" data-split>Simple, from <em>hello</em> to live.</h2>
+  <div class="proc" id="proc"><svg class="path" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path id="ppath" d="M28 0 C 200 60, 300 -20, 360 0 S 560 50, 640 0 S 880 40, 980 0"/></svg><div class="steps" id="steps"></div></div>
+ </div>
+</section>
+
+<section class="pad" id="pricing" style="padding-top:40px">
+ <div class="wrap">
+  <div class="lab"><b>05</b> Pricing</div>
+  <h2 class="h2" data-split>Fixed prices, <em>no surprises.</em></h2>
+  <div class="plans" id="plans"></div>
+  <div class="care">
+   <div class="cc rv"><h3>Care Basic</h3><div class="amt">$49 <small>/ month</small></div><p id="cb"></p><span class="sp"></span><a class="btn line sm" href="#contact" data-pick="Care Basic · $49/month">Add Care Basic</a></div>
+   <div class="cc plus rv" style="--d:.1s"><h3>Care Plus <em style="font-size:18px">· recommended</em></h3><div class="amt">$149 <small>/ month</small></div><p class="promise" id="pr"></p><p id="ps"></p><span class="sp"></span><a class="btn primary sm" href="#contact" data-pick="Care Plus · $149/month">Add Care Plus <svg><use href="#ar"/></svg></a></div>
+   <div class="cc rv" style="--d:.2s"><h3>Add-ons</h3><p style="margin-top:4px">Add to any package.</p><ul class="addons" id="adds"></ul></div>
+  </div>
+  <p class="terms rv" id="terms"></p>
+ </div>
+</section>
+
+<section class="pad" id="about" style="padding-top:40px">
+ <div class="wrap about">
+  <div class="port mask" data-io id="port"><div class="in-img"><span class="mono">YE</span></div><div class="cap"><b>Yana Elmi</b>Founder, ReneVoice AI</div></div>
+  <div>
+   <div class="lab"><b>06</b> The founder</div>
+   <p class="quote" data-split id="quote"></p>
+   <p class="bio rv" id="bio"></p>
+   <div class="btns rv"><a class="btn primary" data-cfg="li" href="#">Connect on LinkedIn <svg><use href="#ar"/></svg></a><a class="btn line" data-cfg="book" href="#contact">Book a call with Yana</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="pad" id="faq" style="padding-top:40px">
+ <div class="wrap faqgrid">
+  <div><div class="lab"><b>07</b> Questions</div><h2 class="h2" data-split>Things people <em>ask.</em></h2></div>
+  <div class="rv" id="faqs"></div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap cgrid">
+  <div>
+   <div class="lab">Start a project</div>
+   <h2 class="h2" data-split>Let's make your business <em>look its best.</em></h2>
+   <p class="lead rv">Tell me about your business. I'll reply within one working day and design a free mockup of your new homepage, with no obligation.</p>
+   <div class="cl rv"><div><span>Email</span><a data-cfg="email" href="#"></a></div><div><span>Call</span><a data-cfg="book" data-hide href="#contact">Book a free 15-minute call</a></div><div><span>Reply time</span>Within one working day</div></div>
+  </div>
+  <div class="fcard rv" style="--d:.15s"><h3>Request your free mockup</h3><div id="fslot"></div></div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><div class="fbig">ReneVoice AI</div><div class="frow"><span>© <span data-cfg="yr"></span> ReneVoice AI · Founded by Yana Elmi · <span data-cfg="org"></span></span><nav><a href="#work">Work</a><a href="#pricing">Pricing</a><a data-cfg="mail" href="#">Email</a><a data-cfg="li" href="#">LinkedIn</a></nav></div></div></footer>
+
+<script>
+{
+/* ===== Fill these in before going live ===== */
+const CONFIG={
+ email:"hello@yourdomain.com",                  // where enquiries go and the address shown on the page
+ address:"",                                    // business address for the footer, e.g. "Storgata 1, 0155 Oslo, Norway"
+ org:"Org. no. 935 482 682",                    // company registration number
+ booking:"https://cal.com/renevoice.ai",        // booking page for calls
+ formspree:"",                                  // Formspree form endpoint, e.g. "https://formspree.io/f/abcdwxyz"
+ linkedin:"https://www.linkedin.com/in/yana22"  // founder's LinkedIn
+};
+/* =========================================== */
+const P="../portfolio/"; // folder that holds the example sites
+const $=id=>document.getElementById(id);
+const $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const fmt=v=>"$"+v.toLocaleString("en-US");
+
+const DATA={
+ examples:[
+  {file:"salon.html",name:"Maison Lune",tag:"Hair salon",url:"maisonlune.com",desc:"A soft, luxurious salon site with services, prices, stylists and booking."},
+  {file:"barber.html",name:"Northside Barber Co.",tag:"Barbershop",url:"northsidebarber.co",desc:"Bold and dark, with a scrolling photo reel, price list and walk-in times."},
+  {file:"cafe.html",name:"Little Fern Coffee",tag:"Café",url:"littlefern.coffee",desc:"Warm and playful, with the menu, opening hours, map and table bookings."}
+ ],
+ svcs:[
+  ["web","Websites","From $320","Fast sites made for phones, designed and built for you. One page or ten, live in 7 to 21 days."],
+  ["seo","Local SEO","From $150","Show up when people nearby search for what you do, with your Google Business profile set up and tidied."],
+  ["copy","Copywriting","In Business and Growth","Clear words that explain what you do and why people should choose you."],
+  ["redo","Redesigns","Quoted per project","Already have a site? We rebuild it so it is faster, current and works on every phone."],
+  ["book","Booking and payments","$200 add-on","Let customers book a slot or pay online, straight from your site, any time of day."],
+  ["news","Monthly content","$199 a month","New posts, offers and updates each month, so Google and your customers see you are active."]
+ ],
+ soon:[["AI chat assistant","Answers questions on your website and takes bookings, day and night."],["AI phone receptionist","Picks up when you can't, answers common questions and books appointments."]],
+ plans:[
+  {n:"Starter",p:320,d:"Live in 7 days",t:"A clear, professional presence.",f:["1-page website","Contact form","We tidy up your text"]},
+  {n:"Business",p:849,d:"Live in 14 days",pop:1,t:"For businesses ready to grow.",f:["Up to 5 pages","Booking request or enquiry form","Help writing your text","Basic SEO setup"]},
+  {n:"Growth",p:1999,d:"Live in 21 days",t:"The full package, done for you.",f:["Up to 10 pages","Live online booking or payments","All your text written for you","Full SEO setup","Google profile tidy-up","Custom animations"]}
+ ],
+ careBasic:"Hosting, security updates and up to 2 small fixes a month. Cancel any time.",
+ promise:"Your website grows with your business. When your services, prices or goals change, we update your site and keep your SEO current, so you don't need anyone else for it.",
+ plusSmall:"Covered by your 1 hour of edits a month. New pages and larger features are quoted separately at a fixed price. Includes hosting, security updates, a monthly visitor report and light monthly upkeep of your page titles, descriptions and keywords, adjusted as your business changes.",
+ addons:[["Google Business profile setup","$150"],["Online booking or payments","$200"],["Extra page","$100"],["Monthly content","$199/mo"]],
+ terms:"Every package works on phones and includes a map, links to your socials and Google profile, and two rounds of changes. You buy your domain and we connect it; hosting comes with a care plan. 50% deposit to start, 50% before your site goes live. Prices in US dollars.",
+ steps:[
+  ["Free mockup","Send your details and I design a quick preview of your new homepage, free."],
+  ["Fixed quote","Pick a package. Pay a 50% deposit and we get started."],
+  ["We build it","I write, design and set everything up. You review it and ask for changes."],
+  ["Go live","Pay the balance, we launch your site and I show you how it works."]
+ ],
+ quote:"I started ReneVoice AI to give local businesses the kind of website big brands have, without the big-agency price or the months of waiting.",
+ bio:"When you work with ReneVoice, you deal with me directly, from your free mockup to the day your site goes live and beyond.",
+ faqs:[
+  ["Do I need to know anything technical?","No. We design and build everything, help with your text, and connect your domain for you. You just answer a few questions about your business."],
+  ["Can you work with businesses outside my country?","Yes. ReneVoice works fully online by email and video call, with businesses anywhere."],
+  ["What if I already have a website?","We can rebuild it so it's faster, easier to use on phones and better at turning visitors into customers."],
+  ["Do I need my own domain?","Yes, you buy your domain (usually around $10–20 a year) and we connect it for you. Hosting is included with a care plan."],
+  ["Who owns the website?","You do. Once it's paid for, the site and its content are yours."],
+  ["What do the care plans cover?","Care Basic ($49/month) covers hosting, security updates and up to 2 small fixes a month. Care Plus ($149/month) keeps your site growing with your business: when your services, prices or goals change, we update your site and keep your SEO current, using your 1 hour of edits a month. It also includes hosting, security, a monthly visitor report and light upkeep of your page titles, descriptions and keywords. New pages and larger features are quoted separately at a fixed price. You can cancel either any time."],
+  ["The Starter package is one page. Is that enough?","For many local businesses, yes: one page can show what you do, your prices, reviews, a map and a contact form. You can add pages later for $100 each."],
+  ["When will the AI assistant and receptionist be ready?","They're in the works. Pick them in the form to join the waitlist and you'll hear first when they launch."]
+ ],
+ trades:["Hair salons","Barbers","Cafés","Plumbers","Nail studios","Dentists","Gyms","Florists","Electricians","Bakeries","Physios","Restaurants"]
+};
+const ICO={
+ web:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 6.5h.01M10 6.5h.01"/>',
+ seo:'<circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5M11 8v6M8 11h6"/>',
+ copy:'<path d="M4 20h4L19 9l-4-4L4 16v4zM14 6l4 4"/>',
+ redo:'<path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/>',
+ book:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M8 14l2.5 2.5L16 12"/>',
+ news:'<path d="M5 4h14v16H5zM9 8h6M9 12h6M9 16h4"/>'
+};
+const icon=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[k]}</svg>`;
+const frame=(ex,w=1280,lazy=false)=>`<div class="screen" data-w="${w}"><iframe src="${P}${ex.file}" title="${ex.name} example website" loading="${lazy?"lazy":"eager"}" tabindex="-1" aria-hidden="true"></iframe></div>`;
+const faqHTML=()=>DATA.faqs.map(q=>`<details><summary>${q[0]}</summary><div class="ans"><p>${q[1]}</p></div></details>`).join("");
+const FORM=`<form id="f" novalidate>
+ <div class="two"><label>Your name<input name="name" required autocomplete="name"></label><label>Business name<input name="business" required autocomplete="organization"></label></div>
+ <div class="two"><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Current website, if any<input name="website" type="url" placeholder="https://"></label></div>
+ <label>Interested in<select id="p" name="package"><option>Not sure yet</option><option>Starter · $320</option><option>Business · $849</option><option>Growth · $1,999</option><option>Care Basic · $49/month</option><option>Care Plus · $149/month</option><option>Redesign of my current site</option><option>SEO, copywriting or monthly content</option><option>AI assistant or receptionist (waitlist)</option></select></label>
+ <label>What does your business do?<textarea name="message" rows="3"></textarea></label>
+ <label class="hp" aria-hidden="true">Leave this empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label>
+ <div class="fend"><button class="btn primary" type="submit" id="send">Send request</button><span class="fine">Your details are only used to reply to you.</span></div>
+ <div id="done" role="status" hidden></div>
+</form>`;
+
+/* split headings into words for staggered reveals */
+function splitWords(el){
+ let i=0;const walk=n=>{[...n.childNodes].forEach(c=>{
+  if(c.nodeType===3){const frag=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(t=>{if(!t)return;if(/^\s+$/.test(t)){frag.append(t);return}const o=document.createElement("span");o.className="w";const s=document.createElement("span");s.textContent=t;s.style.setProperty("--i",i++);o.append(s);frag.append(o)});c.replaceWith(frag)}
+  else if(c.nodeType===1)walk(c)})};
+ walk(el);
+}
+
+function boot(){
+ /* config */
+ $$('[data-cfg="email"]').forEach(a=>{a.textContent=CONFIG.email;a.href="mailto:"+CONFIG.email});
+ $$('[data-cfg="mail"]').forEach(a=>a.href="mailto:"+CONFIG.email);
+ $$('[data-cfg="li"]').forEach(a=>{a.href=CONFIG.linkedin;a.target="_blank";a.rel="noopener"});
+ $$('[data-cfg="org"]').forEach(e=>e.textContent=(CONFIG.address?CONFIG.address+(CONFIG.org?" · ":""):"")+CONFIG.org);
+ $$('[data-cfg="yr"]').forEach(e=>e.textContent=new Date().getFullYear());
+ if(/^https:\/\//.test(CONFIG.booking))$$('[data-cfg="book"]').forEach(a=>{a.href=CONFIG.booking;a.target="_blank";a.rel="noopener"});
+ else $$('[data-cfg="book"][data-hide]').forEach(a=>a.hidden=true);
+ document.addEventListener("click",e=>{const a=e.target.closest("[data-pick]");if(a&&$("p"))$("p").value=a.dataset.pick});
+
+ /* live previews scaled to their frames */
+ const fit=sc=>{const f=sc.querySelector("iframe"),w=+sc.dataset.w,s=sc.clientWidth/w;if(!s)return;f.style.width=w+"px";f.style.height=Math.ceil(sc.clientHeight/s)+"px";f.style.transform=`scale(${s})`};
+ const ro=new ResizeObserver(es=>es.forEach(e=>fit(e.target)));
+ $$(".screen[data-w]").forEach(s=>{fit(s);ro.observe(s)});
+
+ /* reveals */
+ $$("[data-split]").forEach(splitWords);
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12,rootMargin:"0px 0px -8% 0px"});
+ $$(".rv,[data-split],[data-io]").forEach(el=>RM?el.classList.add("in"):io.observe(el));
+
+ /* counters */
+ const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.count,pre=el.dataset.pre||"",suf=el.dataset.suf||"";if(RM){el.textContent=pre+to.toLocaleString("en-US")+suf;return}const rvp=el.closest(".rv"),dl=rvp?(parseFloat(getComputedStyle(rvp).getPropertyValue("--d"))||0)*1000+250:0;const t0=performance.now()+dl;const step=t=>{const k=clamp((t-t0)/1600),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=pre+v.toLocaleString("en-US")+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+ $$("[data-count]").forEach(el=>{if(!RM)el.textContent=(el.dataset.pre||"")+"0"+(el.dataset.suf||"");cio.observe(el)});
+
+ /* header + menu */
+ const hdr=$("hdr");if(hdr){const f=()=>hdr.classList.toggle("sc",scrollY>10);addEventListener("scroll",f,{passive:true});f()}
+ const bg=$("burger"),mn=$("mnav");
+ if(bg&&mn){bg.addEventListener("click",()=>{const o=document.body.classList.toggle("menu");bg.setAttribute("aria-expanded",o)});mn.addEventListener("click",e=>{if(e.target.closest("a")){document.body.classList.remove("menu");bg.setAttribute("aria-expanded","false")}})}
+
+ /* form */
+ const f=$("f");if(!f)return;const done=$("done"),send=$("send");
+ const say=(m,ok)=>{done.hidden=false;done.className=ok?"ok":"err";done.textContent=m};
+ f.addEventListener("submit",async e=>{
+  e.preventDefault();if(!f.reportValidity())return;
+  const d=new FormData(f);
+  if(!/^https:\/\/formspree\.io\/f\//.test(CONFIG.formspree)){
+   const body=`Name: ${d.get("name")}\nBusiness: ${d.get("business")}\nEmail: ${d.get("email")}\nWebsite: ${d.get("website")}\nInterested in: ${d.get("package")}\n\n${d.get("message")}`;
+   location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent("Website enquiry from "+d.get("business"))}&body=${encodeURIComponent(body)}`;
+   say("Your email app should open with your request filled in. Press send to finish. If it didn't open, email "+CONFIG.email+".",true);return;
+  }
+  send.disabled=true;send.textContent="Sending…";
+  try{const r=await fetch(CONFIG.formspree,{method:"POST",body:d,headers:{Accept:"application/json"}});if(!r.ok)throw 0;f.reset();say("Thank you. Your request has arrived and I'll reply within one working day. Yana",true)}
+  catch(_){say("That didn't send. Please try again or email "+CONFIG.email+".",false)}
+  finally{send.disabled=false;send.textContent="Send request"}
+ });
+}
+
+/* run fn(progress) for an element while it scrolls through the viewport */
+const scrubbers=[];
+function scrub(el,fn){scrubbers.push([el,fn])}
+let ticking=false;
+function runScrub(){ticking=false;const vh=innerHeight;for(const [el,fn] of scrubbers){const r=el.getBoundingClientRect();if(r.bottom<-vh||r.top>vh*2)continue;fn(r,vh)}}
+addEventListener("scroll",()=>{if(!ticking){ticking=true;requestAnimationFrame(runScrub)}},{passive:true});
+addEventListener("resize",()=>requestAnimationFrame(runScrub));
+
+const EX=DATA.examples;
+const hero=EX.find(e=>/caf/i.test(e.tag))||EX[0];
+$("zurl").textContent=hero.url;$("zslot").innerHTML=frame(hero);
+const salon=EX.find(e=>/salon/i.test(e.tag))||EX[1];
+$("banew").innerHTML=frame(salon);
+$("stack").innerHTML=EX.map((e,i)=>`<article class="card"><div><span class="num">0${i+1}</span><h3>${e.name}</h3><p>${e.desc}</p><span class="tg">${e.tag}</span><br><a class="go" href="${P}${e.file}" target="_blank" rel="noopener">Visit the site <svg width="16" height="16"><use href="#ar"/></svg></a></div><div class="pv"><div class="bar"><i></i><i></i><i></i></div>${frame(e)}</div></article>`).join("");
+$("svcs").innerHTML=DATA.svcs.map((s,i)=>`<div class="svc rv${i?"":" open"}"><button aria-expanded="${!i}"><span class="n">0${i+1}</span><h3>${s[1]}</h3><span class="from">${s[2]}</span></button><div class="body"><div><p>${s[3]}</p></div></div></div>`).join("");
+[["s1h","s1p",0],["s2h","s2p",1]].forEach(([h,p,i])=>{$(h).textContent=DATA.soon[i][0];$(p).textContent=DATA.soon[i][1]});
+$("steps").innerHTML=DATA.steps.map((s,i)=>`<div class="step rv" style="--d:${i*.12}s"><span class="dot">${i+1}</span><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+$("plans").innerHTML=DATA.plans.map((x,i)=>`<div class="plan rv${x.pop?" pop":""}" style="--d:${i*.1}s"><div class="hd"><h3>${x.n}</h3>${x.pop?'<span class="badge">Most popular</span>':""}</div><div class="price">${fmt(x.p)}</div><div class="d">${x.d} · ${x.t}</div><ul>${x.f.map(f=>`<li>${f}</li>`).join("")}</ul><a class="btn ${x.pop?"primary":"line"}" href="#contact" data-pick="${x.n} · ${fmt(x.p)}">Choose ${x.n}</a></div>`).join("");
+$("cb").textContent=DATA.careBasic;$("pr").textContent=DATA.promise;$("ps").textContent=DATA.plusSmall;$("terms").textContent=DATA.terms;
+$("adds").innerHTML=DATA.addons.map(a=>`<li><span>${a[0]}</span><b>${a[1]}</b></li>`).join("");
+$("quote").textContent="“"+DATA.quote+"”";$("bio").textContent=DATA.bio;
+$("faqs").innerHTML=faqHTML();$("fslot").innerHTML=FORM;
+boot();
+
+/* services accordion */
+$$(".svc").forEach(s=>s.querySelector("button").addEventListener("click",()=>{const o=!s.classList.contains("open");$$(".svc").forEach(x=>{x.classList.remove("open");x.querySelector("button").setAttribute("aria-expanded","false")});if(o){s.classList.add("open");s.querySelector("button").setAttribute("aria-expanded","true")}}));
+
+/* before/after drag */
+const ba=$("ba");let dragging=false,touched=false;
+const setCut=v=>{v=clamp(v,0,100);ba.style.setProperty("--cut",v+"%");ba.setAttribute("aria-valuenow",Math.round(v))};
+const fromEv=e=>{const r=ba.getBoundingClientRect();setCut((e.clientX-r.left)/r.width*100)};
+ba.addEventListener("pointerdown",e=>{dragging=touched=true;ba.setPointerCapture(e.pointerId);fromEv(e)});
+ba.addEventListener("pointermove",e=>{if(dragging)fromEv(e)});
+ba.addEventListener("pointerup",()=>dragging=false);
+ba.addEventListener("keydown",e=>{const v=parseFloat(ba.style.getPropertyValue("--cut"))||50;if(e.key==="ArrowLeft"){setCut(v-5);touched=true}if(e.key==="ArrowRight"){setCut(v+5);touched=true}});
+if(!RM){const o=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;o.disconnect();const t0=performance.now();const f=t=>{if(touched)return;const k=clamp((t-t0)/2600);setCut(50+40*Math.sin(k*Math.PI*2)*(1-k*.6));if(k<1)requestAnimationFrame(f);else setCut(50)};setTimeout(()=>requestAnimationFrame(f),500)},{threshold:.5});o.observe(ba)}
+
+/* scroll motion */
+if(!RM){
+ // header hides on scroll down
+ let ly=0;addEventListener("scroll",()=>{const y=scrollY;$("hdr").classList.toggle("hide",y>ly&&y>300&&!document.body.classList.contains("menu"));ly=y},{passive:true});
+ // hero preview widens to full width
+ const z=$("zoom");
+ scrub(z,(r,vh)=>{const k=clamp((vh-r.top)/(vh*.9));const mob=innerWidth<=640;z.style.setProperty("--zw",(mob?92+8*k:82+18*k)+"%");z.style.setProperty("--zr",(28-28*k)+"px")});
+ // stacking cards shrink as the next one covers them
+ const cards=$$(".card");
+ scrub($("stack"),()=>{cards.forEach((c,i)=>{const nx=cards[i+1];if(!nx){c.style.setProperty("--s",1);return}const a=c.getBoundingClientRect(),b=nx.getBoundingClientRect();const k=clamp(1-(b.top-a.top)/a.height);c.style.setProperty("--s",1-.06*k);c.style.setProperty("--b",1-.08*k)})});
+ // process line draws in
+ const p=$("ppath"),len=p.getTotalLength();p.style.setProperty("--len",len);
+ const steps=$$(".step");
+ scrub($("proc"),(r,vh)=>{const k=clamp((vh*.85-r.top)/(vh*.5));p.style.setProperty("--off",len*(1-k));steps.forEach((s,i)=>s.classList.toggle("on",k>(i/steps.length)+.05))});
+ // portrait parallax
+ scrub($("port"),(r,vh)=>{$("port").firstElementChild.style.setProperty("--py",((r.top+r.height/2-vh/2)*-.08)+"px")});
+ runScrub();
+}else $$(".step").forEach(s=>s.classList.add("on"));
+}
+</script>
+</body>
+</html>
