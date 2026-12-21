@@ -1,10 +1,10 @@
 # ReneVoice AI website
 
-A single-file website (`index.html`) for ReneVoice AI. No build step, no dependencies.
+The ReneVoice AI website. `index.html` is the homepage (the Studio style), `portfolio/` holds the example sites, and `styles/` holds the source for the homepage and the two styles that weren't picked.
 
 ## Before going live
 
-Open `index.html` and fill in the `CONFIG` block near the bottom:
+Open `styles/src/core.js` and fill in the `CONFIG` block at the top, then run `python3 styles/build.py` to rebuild `index.html`. (Quick option: edit the same `CONFIG` block inside `index.html` directly, but it will be overwritten the next time someone runs the build.)
 
 | Setting | What it is |
 |---|---|
@@ -13,6 +13,7 @@ Open `index.html` and fill in the `CONFIG` block near the bottom:
 | `org` | Company registration number |
 | `booking` | Booking page for 15-minute calls (Calendly, Cal.com…). Leave empty to hide the button |
 | `formspree` | Your Formspree form endpoint. Leave empty and the form opens the visitor's email app instead |
+| `linkedin` | Founder's LinkedIn profile |
 
 ### Contact form (Formspree)
 
@@ -27,7 +28,7 @@ All three options give free HTTPS and a custom domain. Pick one.
 
 **Netlify (easiest)**
 1. Go to https://app.netlify.com and sign in with GitHub.
-2. Add new site → Import an existing project → pick `renevoice-site`.
+2. Add new site → Import an existing project → pick `ReneVoice-AI`.
 3. Leave build command empty and publish directory as `/`. Deploy.
 4. Domain management → Add your domain and follow the DNS steps.
 

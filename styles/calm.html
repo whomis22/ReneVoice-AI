@@ -487,8 +487,8 @@ function boot(){
  $$(".rv,[data-split],[data-io]").forEach(el=>RM?el.classList.add("in"):io.observe(el));
 
  /* counters */
- const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.count,pre=el.dataset.pre||"",suf=el.dataset.suf||"";if(RM){el.textContent=pre+to.toLocaleString("en-US")+suf;return}const t0=performance.now();const step=t=>{const k=clamp((t-t0)/1400),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=pre+v.toLocaleString("en-US")+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
- $$("[data-count]").forEach(el=>cio.observe(el));
+ const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.count,pre=el.dataset.pre||"",suf=el.dataset.suf||"";if(RM){el.textContent=pre+to.toLocaleString("en-US")+suf;return}const rvp=el.closest(".rv"),dl=rvp?(parseFloat(getComputedStyle(rvp).getPropertyValue("--d"))||0)*1000+250:0;const t0=performance.now()+dl;const step=t=>{const k=clamp((t-t0)/1600),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=pre+v.toLocaleString("en-US")+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+ $$("[data-count]").forEach(el=>{if(!RM)el.textContent=(el.dataset.pre||"")+"0"+(el.dataset.suf||"");cio.observe(el)});
 
  /* header + menu */
  const hdr=$("hdr");if(hdr){const f=()=>hdr.classList.toggle("sc",scrollY>10);addEventListener("scroll",f,{passive:true});f()}

@@ -63,7 +63,7 @@ header.sc{background:rgba(9,9,13,.7);backdrop-filter:blur(16px);-webkit-backdrop
 #mnav .btn{margin-top:24px;align-self:flex-start;font-size:16px}
 
 /* hero */
-.hero{min-height:100vh;padding:150px 0 0;overflow:hidden}
+.hero{min-height:100vh;padding:128px 0 0;overflow:hidden}
 .hero .glow{position:absolute;width:900px;height:900px;left:50%;top:-380px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(201,163,106,.28),transparent);pointer-events:none}
 .hero .grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:80px 80px;mask-image:radial-gradient(ellipse 70% 55% at 50% 30%,#000,transparent);-webkit-mask-image:radial-gradient(ellipse 70% 55% at 50% 30%,#000,transparent);opacity:.5;pointer-events:none}
 .hero .wrap{position:relative;text-align:center}
@@ -71,7 +71,7 @@ header.sc{background:rgba(9,9,13,.7);backdrop-filter:blur(16px);-webkit-backdrop
 .tagline b{background:var(--brass);color:var(--ink);border-radius:0;padding:3px 9px;font-size:12px;font-weight:600}
 .live{width:7px;height:7px;border-radius:50%;background:#3ee08f;box-shadow:0 0 0 0 rgba(62,224,143,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 8px rgba(62,224,143,0)}100%{box-shadow:0 0 0 0 rgba(62,224,143,0)}}
-h1{font-size:clamp(64px,11vw,180px);margin:28px auto 0;max-width:11ch;line-height:.86}
+h1{font-size:clamp(60px,8.6vw,140px);margin:28px auto 0;max-width:11ch;line-height:.86}
 h1 .g{background:linear-gradient(90deg,var(--brass) 10%,#f3dcb0 50%,var(--brass) 90%);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 6s linear infinite}
 @keyframes sheen{to{background-position:-200% 0}}
 .hero .lead{margin:28px auto 0;text-align:center}
@@ -144,6 +144,12 @@ h1 .g{background:linear-gradient(90deg,var(--brass) 10%,#f3dcb0 50%,var(--brass)
 .pc.pop .btn{background:var(--ink);color:var(--tx)}
 html,body{overflow-x:clip}
 .burger{border-radius:0!important;box-shadow:inset 0 0 0 1.5px rgba(237,230,218,.4);background:transparent!important}
+.hstats{display:flex;justify-content:center;gap:0;margin:40px auto 0;width:max-content;max-width:100%;border:1.5px solid var(--line)}
+.hstats div{padding:16px 30px;border-left:1.5px solid var(--line);text-align:center}
+.hstats div:first-child{border-left:0}
+.hstats b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:44px;line-height:1;color:var(--brass);font-variant-numeric:tabular-nums}
+.hstats span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mu);font-weight:600}
+@media(max-width:700px){.hstats div{padding:12px 14px}.hstats b{font-size:32px}.hstats span{font-size:9.5px;letter-spacing:.12em}}
 /* services menu */
 .svcs.menu{background:none;box-shadow:none;border-radius:0;overflow:visible}
 .svcs.menu .item{background:none}
@@ -332,6 +338,7 @@ footer{padding:120px 0 40px;overflow:hidden}
   <h1 data-split>Websites <span class="outline">customers</span> <span class="g">can't ignore.</span></h1>
   <p class="lead rv" style="--d:.5s">ReneVoice AI designs and builds fast, beautiful websites for salons, cafés, trades and every kind of local business, at a fixed price.</p>
   <div class="hbtns rv" style="--d:.65s"><a class="btn primary" href="#contact">Get your free mockup <span class="ar"><svg><use href="#ar"/></svg></span></a><a class="btn ghost" href="#work">See our work</a></div>
+  <div class="hstats rv" style="--d:.75s"><div><b data-count="320" data-pre="$">$320</b><span>Websites from</span></div><div><b data-count="7">7</b><span>Days to go live</span></div><div><b data-count="2">2</b><span>Rounds of changes</span></div></div>
   <p class="by rv" style="--d:.8s">Designed and led by <a data-cfg="li" href="#about">Yana Elmi</a>, founder</p>
  </div>
  <div class="stage" id="stage" aria-hidden="true"><div class="deck" id="deck"></div></div>
@@ -534,8 +541,8 @@ function boot(){
  $$(".rv,[data-split],[data-io]").forEach(el=>RM?el.classList.add("in"):io.observe(el));
 
  /* counters */
- const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.count,pre=el.dataset.pre||"",suf=el.dataset.suf||"";if(RM){el.textContent=pre+to.toLocaleString("en-US")+suf;return}const t0=performance.now();const step=t=>{const k=clamp((t-t0)/1400),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=pre+v.toLocaleString("en-US")+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
- $$("[data-count]").forEach(el=>cio.observe(el));
+ const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,to=+el.dataset.count,pre=el.dataset.pre||"",suf=el.dataset.suf||"";if(RM){el.textContent=pre+to.toLocaleString("en-US")+suf;return}const rvp=el.closest(".rv"),dl=rvp?(parseFloat(getComputedStyle(rvp).getPropertyValue("--d"))||0)*1000+250:0;const t0=performance.now()+dl;const step=t=>{const k=clamp((t-t0)/1600),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=pre+v.toLocaleString("en-US")+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+ $$("[data-count]").forEach(el=>{if(!RM)el.textContent=(el.dataset.pre||"")+"0"+(el.dataset.suf||"");cio.observe(el)});
 
  /* header + menu */
  const hdr=$("hdr");if(hdr){const f=()=>hdr.classList.toggle("sc",scrollY>10);addEventListener("scroll",f,{passive:true});f()}
@@ -578,10 +585,10 @@ $("svcs").innerHTML=DATA.svcs.map((x,i)=>`<div class="item rv" style="--d:${(i%2
 [["s1h","s1p",0],["s2h","s2p",1]].forEach(([h,p,i])=>{$(h).textContent=DATA.soon[i][0];$(p).textContent=DATA.soon[i][1]});
 $("steps").insertAdjacentHTML("beforeend",DATA.steps.map((s,i)=>`<div class="step"><span>Step ${i+1}</span><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join(""));
 /* pricing cards */
-const plan=(x)=>`<article class="pc${x.pop?" pop":""}">${x.pop?'<span class="flag">Most popular</span>':""}<span class="kind">Website · ${x.d}</span><h3>${x.n}</h3><div class="price">${fmt(x.p)}<small>one-off</small></div><div class="d">${x.t}</div><ul>${x.f.map(f=>`<li>${f}</li>`).join("")}</ul><a class="btn${x.pop?"":" out"}" href="#contact" data-pick="${x.n} · ${fmt(x.p)}">Choose ${x.n}</a></article>`;
+const plan=(x)=>`<article class="pc${x.pop?" pop":""}">${x.pop?'<span class="flag">Most popular</span>':""}<span class="kind">Website · ${x.d}</span><h3>${x.n}</h3><div class="price"><span data-count="${x.p}" data-pre="$">${fmt(x.p)}</span><small>one-off</small></div><div class="d">${x.t}</div><ul>${x.f.map(f=>`<li>${f}</li>`).join("")}</ul><a class="btn${x.pop?"":" out"}" href="#contact" data-pick="${x.n} · ${fmt(x.p)}">Choose ${x.n}</a></article>`;
 $("ptrack").innerHTML=DATA.plans.map(plan).join("")+
-`<article class="pc"><span class="kind">Care plan · monthly</span><h3>Care Basic</h3><div class="price">$49<small>/ month</small></div><p class="fine2">${DATA.careBasic}</p><a class="btn out" href="#contact" data-pick="Care Basic · $49/month">Add Care Basic</a></article>`+
-`<article class="pc"><span class="flag">Recommended</span><span class="kind">Care plan · monthly</span><h3>Care Plus</h3><div class="price">$149<small>/ month</small></div><p class="promise">${DATA.promise}</p><p class="fine2">${DATA.plusSmall}</p><a class="btn" href="#contact" data-pick="Care Plus · $149/month">Add Care Plus</a></article>`+
+`<article class="pc"><span class="kind">Care plan · monthly</span><h3>Care Basic</h3><div class="price"><span data-count="49" data-pre="$">$49</span><small>/ month</small></div><p class="fine2">${DATA.careBasic}</p><a class="btn out" href="#contact" data-pick="Care Basic · $49/month">Add Care Basic</a></article>`+
+`<article class="pc"><span class="flag">Recommended</span><span class="kind">Care plan · monthly</span><h3>Care Plus</h3><div class="price"><span data-count="149" data-pre="$">$149</span><small>/ month</small></div><p class="promise">${DATA.promise}</p><p class="fine2">${DATA.plusSmall}</p><a class="btn" href="#contact" data-pick="Care Plus · $149/month">Add Care Plus</a></article>`+
 `<article class="pc"><span class="kind">Extras</span><h3>Add-ons</h3><p class="d" style="margin-top:14px">Add to any package.</p><ul class="adds">${DATA.addons.map(a=>`<li><span>${a[0]}</span><b>${a[1]}</b></li>`).join("")}</ul></article><span class="pend" aria-hidden="true"></span>`;
 $("terms").textContent=DATA.terms;
 $("quote").innerHTML=DATA.quote.split(" ").map(w=>`<span class="w">${w}</span>`).join(" ");
