@@ -14,15 +14,19 @@ Open `styles/src/core.js` and fill in the `CONFIG` block at the top, then run `p
 | `address` | Business address, shown in the footer |
 | `org` | Company registration number |
 | `booking` | Booking page for 15-minute calls (Calendly, Cal.com…). Leave empty to hide the button |
-| `formspree` | Your Formspree form endpoint. Leave empty and the form opens the visitor's email app instead |
+| `formspree` | Optional. Leave empty to use Netlify Forms (recommended on Netlify). Put a Formspree endpoint here only if the site is hosted somewhere else |
 | `linkedin` | Founder's LinkedIn profile |
 
-### Contact form (Formspree)
+### Contact form (Netlify Forms)
 
-1. Sign up free at https://formspree.io with the email you want enquiries sent to.
-2. Create a new form and copy its endpoint (`https://formspree.io/f/xxxxxxx`).
-3. Paste it into `CONFIG.formspree`.
-4. Send a test enquiry from the live site and confirm it in your inbox (the first one asks you to verify).
+The form sends in the background and shows a thank-you line. Nothing opens on the visitor's phone. Submissions go to Netlify Forms (form name `contact`).
+
+1. In Netlify, open the project, go to **Forms** and turn on form detection.
+2. Deploy the site again, so Netlify finds the `contact` form.
+3. Under **Forms → Form notifications**, add an email notification to the inbox that should get enquiries.
+4. Send a test enquiry from the live site and check that it arrives, including the spam folder.
+
+Netlify Forms only work on the live Netlify site, not in local previews. Hosting somewhere else? Put a Formspree endpoint in `CONFIG.formspree` instead.
 
 ## Deploy for free
 
