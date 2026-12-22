@@ -4,7 +4,7 @@ const CONFIG={
  address:"",                                    // business address for the footer, e.g. "Storgata 1, 0155 Oslo, Norway"
  org:"Org. no. 935 482 682",                    // company registration number
  booking:"https://cal.com/renevoice.ai",        // booking page for calls
- formspree:"",                                  // Formspree form endpoint, e.g. "https://formspree.io/f/abcdwxyz"
+ formspree:"",                                  // optional. Empty = Netlify Forms (form "contact", emails set in Netlify). Or a Formspree endpoint, e.g. "https://formspree.io/f/abcdwxyz"
  linkedin:"https://www.linkedin.com/in/yana22"  // founder's LinkedIn
 };
 /* =========================================== */
@@ -71,12 +71,13 @@ const ICO={
 const icon=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[k]}</svg>`;
 const frame=(ex,w=1280,lazy=false)=>`<div class="screen" data-w="${w}"><iframe src="${P}${ex.file}" title="${ex.name} example website" loading="${lazy?"lazy":"eager"}" tabindex="-1" aria-hidden="true"></iframe></div>`;
 const faqHTML=()=>DATA.faqs.map(q=>`<details><summary>${q[0]}</summary><div class="ans"><p>${q[1]}</p></div></details>`).join("");
-const FORM=`<form id="f" novalidate>
+const FORM=`<form id="f" name="contact" method="POST" novalidate>
+ <input type="hidden" name="form-name" value="contact">
  <div class="two"><label>Your name<input name="name" required autocomplete="name"></label><label>Business name<input name="business" required autocomplete="organization"></label></div>
  <div class="two"><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Current website, if any<input name="website" type="url" placeholder="https://"></label></div>
  <label>Interested in<select id="p" name="package"><option>Not sure yet</option><option>Starter · $320</option><option>Business · $849</option><option>Growth · $1,999</option><option>Care Basic · $49/month</option><option>Care Plus · $149/month</option><option>Redesign of my current site</option><option>SEO, copywriting or monthly content</option><option>AI assistant or receptionist (waitlist)</option></select></label>
  <label>What does your business do?<textarea name="message" rows="3"></textarea></label>
- <label class="hp" aria-hidden="true">Leave this empty<input name="_gotcha" tabindex="-1" autocomplete="off"></label>
+ <label class="hp" aria-hidden="true">Leave this empty<input name="bot-field" tabindex="-1" autocomplete="off"></label>
  <div class="fend"><button class="btn primary" type="submit" id="send">Send request</button><span class="fine">Your details are only used to reply to you.</span></div>
  <div id="done" role="status" hidden></div>
 </form>`;
@@ -125,15 +126,15 @@ function boot(){
  f.addEventListener("submit",async e=>{
   e.preventDefault();if(!f.reportValidity())return;
   const d=new FormData(f);
-  if(!/^https:\/\/formspree\.io\/f\//.test(CONFIG.formspree)){
-   const body=`Name: ${d.get("name")}\nBusiness: ${d.get("business")}\nEmail: ${d.get("email")}\nWebsite: ${d.get("website")}\nInterested in: ${d.get("package")}\n\n${d.get("message")}`;
-   location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent("Website enquiry from "+d.get("business"))}&body=${encodeURIComponent(body)}`;
-   say("Your email app should open with your request filled in. Press send to finish. If it didn't open, email "+CONFIG.email+".",true);return;
-  }
-  send.disabled=true;send.textContent="Sending…";
-  try{const r=await fetch(CONFIG.formspree,{method:"POST",body:d,headers:{Accept:"application/json"}});if(!r.ok)throw 0;f.reset();say("Thank you. Your request has arrived and I'll reply within one working day. Yana",true)}
-  catch(_){say("That didn't send. Please try again or email "+CONFIG.email+".",false)}
-  finally{send.disabled=false;send.textContent="Send request"}
+  send.disabled=true;send.textContent="Sending…";done.hidden=true;
+  try{
+   const fs=/^https:\/\/formspree\.io\/f\//.test(CONFIG.formspree);
+   const r=fs?await fetch(CONFIG.formspree,{method:"POST",body:d,headers:{Accept:"application/json"}})
+            :await fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(d).toString()});
+   if(!r.ok)throw 0;
+   f.reset();say("One step closer to building your dream. Your request is in, and Yana will reply within one working day.",true);
+  }catch(_){say("That didn't send. Please try again, or email "+CONFIG.email+".",false)}
+  finally{send.disabled=false;send.textContent="Send request";done.scrollIntoView({block:"center",behavior:"smooth"})}
  });
 }
 
