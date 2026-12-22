@@ -7,7 +7,14 @@
 <meta name="description" content="ReneVoice AI, founded by Yana Elmi, designs and builds fast websites for local businesses. Fixed prices from $320, live in 7 days.">
 <meta name="author" content="Yana Elmi">
 <meta name="theme-color" content="#0e0d0b">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c5cff'/%3E%3Cg fill='%23fff'%3E%3Crect x='7' y='13' width='3' height='6' rx='1.5'/%3E%3Crect x='12' y='9' width='3' height='14' rx='1.5'/%3E%3Crect x='17' y='7' width='3' height='18' rx='1.5'/%3E%3Crect x='22' y='11' width='3' height='10' rx='1.5'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="../portfolio/../brand/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="../portfolio/../brand/renevoice-icon-192.png">
+<link rel="apple-touch-icon" href="../portfolio/../brand/renevoice-icon-180.png">
+<meta property="og:title" content="ReneVoice AI · Websites for local businesses">
+<meta property="og:description" content="Bold, fast websites for local businesses. Fixed prices from $320, live in 7 days. Founded by Yana Elmi.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="../portfolio/../brand/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"ReneVoice AI","founder":{"@type":"Person","name":"Yana Elmi","jobTitle":"Founder","sameAs":["https://www.linkedin.com/in/yana22"]},"priceRange":"$320–$1,999","areaServed":"Worldwide"}</script>
@@ -48,7 +55,12 @@ section{position:relative;scroll-margin-top:70px}
 header{position:fixed;inset:0 0 auto;z-index:60;transition:background .4s,backdrop-filter .4s}
 header.sc{background:rgba(9,9,13,.7);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
 .nav{display:flex;align-items:center;height:72px;gap:30px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;letter-spacing:-.02em}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .lh{height:40px;width:auto;transition:transform .6s var(--e)}
+.logo:hover .lh{transform:rotate(-6deg)}
+.logo .lw{height:15px;width:auto}
+.flogo{display:block;width:min(320px,70vw);height:auto;margin-bottom:34px}
+@media(max-width:700px){.logo .lh{height:34px}.logo .lw{height:12px}}
 .logo i{width:30px;height:30px;border-radius:0;background:var(--brass);display:grid;place-items:center}
 .links{display:flex;gap:4px;margin:0 auto;padding:5px;border-radius:0;background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px var(--line)}
 .links a{padding:8px 15px;border-radius:0;font-size:15px;color:#cfcfd8;transition:background .3s,color .3s}
@@ -323,7 +335,7 @@ footer{padding:120px 0 40px;overflow:hidden}
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="al" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol><symbol id="ar" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="bars" viewBox="0 0 18 18"><g fill="#fff"><rect x="2" y="7" width="2.4" height="4" rx="1.2"/><rect x="6" y="4" width="2.4" height="10" rx="1.2"/><rect x="10" y="2" width="2.4" height="14" rx="1.2"/><rect x="14" y="5.5" width="2.4" height="7" rx="1.2"/></g></symbol></svg>
 <header id="hdr"><div class="wrap nav">
- <a class="logo" href="#top"><i><svg width="18" height="18"><use href="#bars"/></svg></i>ReneVoice AI</a>
+ <a class="logo" href="#top" aria-label="ReneVoice AI, back to top"><img class="lh" src="../portfolio/../brand/renevoice-head-light.svg" alt="" width="37" height="40"><img class="lw" src="../portfolio/../brand/renevoice-wordmark-light.svg" alt="ReneVoice AI" width="131" height="15"></a>
  <nav class="links" aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#faq">FAQ</a></nav>
  <div class="cta"><a class="btn primary sm" href="#contact">Free mockup <span class="ar"><svg><use href="#ar"/></svg></span></a></div>
  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"></button>
@@ -423,6 +435,7 @@ footer{padding:120px 0 40px;overflow:hidden}
 
 <footer>
  <div class="fword" id="fword" aria-hidden="true">ReneVoice AI ReneVoice AI</div>
+ <div class="wrap"><img class="flogo" src="../portfolio/../brand/renevoice-logo-light.svg" alt="ReneVoice AI logo" width="320" height="190"></div>
  <div class="wrap frow"><span>© <span data-cfg="yr"></span> ReneVoice AI · Founded by Yana Elmi · <span data-cfg="org"></span></span><nav><a href="#work">Work</a><a href="#pricing">Pricing</a><a data-cfg="mail" href="#">Email</a><a data-cfg="li" href="#">LinkedIn</a></nav></div>
 </footer>
 
