@@ -22,27 +22,22 @@ const DATA={
   {file:"cafe.html",name:"Little Fern Coffee",tag:"Café",url:"littlefern.coffee",desc:"Warm and playful, with the menu, opening hours, map and table bookings."}
  ],
  svcs:[
-  ["web","Websites","From $320","Fast sites made for phones, designed and built for you. One page or ten, live in 7 to 21 days."],
-  ["seo","Local SEO","From $150","Show up when people nearby search for what you do, with your Google Business profile set up and tidied."],
-  ["copy","Copywriting","In Business and Growth","Clear words that explain what you do and why people should choose you."],
-  ["redo","Redesigns","Quoted per project","Already have a site? We rebuild it so it is faster, current and works on every phone."],
-  ["book","Booking and payments","$200 add-on","Let customers book a slot or pay online, straight from your site, any time of day."],
-  ["news","Monthly content","$199 a month","New posts, offers and updates each month, so Google and your customers see you are active."]
+  ["web","Websites","$399","A one-of-one site, designed from scratch around your business and your own photos. Live in 7 days."],
+  ["redo","Redesigns","$399","Already have a site? We rebuild it so it is faster, current and works on every phone."],
+  ["copy","Copywriting","Included","Send us your text and details. We turn them into clear words that explain what you do."],
+  ["seo","Local SEO","In the care plan","Show up when people nearby search for what you do, with your Google Business profile set up and kept current."],
+  ["book","Booking and payments","In the care plan","Let customers book a slot or pay online, straight from your site, any time of day."],
+  ["news","Monthly content","In the care plan","New posts, offers and updates each month, so Google and your customers see you are active."]
  ],
  soon:[["AI chat assistant","Answers questions on your website and takes bookings, day and night."],["AI phone receptionist","Picks up when you can't, answers common questions and books appointments."]],
  plans:[
-  {n:"Starter",p:320,d:"Live in 7 days",t:"A clear, professional presence.",f:["1-page website","Contact form","We tidy up your text"]},
-  {n:"Business",p:849,d:"Live in 14 days",pop:1,t:"For businesses ready to grow.",f:["Up to 5 pages","Booking request or enquiry form","Help writing your text","Basic SEO setup"]},
-  {n:"Growth",p:1999,d:"Live in 21 days",t:"The full package, done for you.",f:["Up to 10 pages","Live online booking or payments","All your text written for you","Full SEO setup","Google profile tidy-up","Custom animations"]}
+  {n:"Website",p:399,pop:1,k:"Live in 7 days",u:"one-time",t:"Designed from scratch for you. No two are the same.",f:["One-page website, built around your own photos","Custom animation","Contact form, map and social links","We tidy up your text","Two rounds of changes","Yours once it is paid for"],a:"Get your website",pick:"Website · $399"},
+  {n:"Care plan",p:49.99,k:"Optional · monthly",u:"/ month",t:"Your website grows with your business. Cancel any time.",f:["Edits and changes, up to 1 hour a month","SEO, set up and kept current","Online booking or payments","Google Business profile, set up and kept current","Monthly posts and offers, written for you","Hosting, security and a monthly visitor report"],a:"Add the care plan",pick:"Website + care plan · $399 + $49.99/month"}
  ],
- careBasic:"Hosting, security updates and up to 2 small fixes a month. Cancel any time.",
- promise:"Your website grows with your business. When your services, prices or goals change, we update your site and keep your SEO current, so you don't need anyone else for it.",
- plusSmall:"Covered by your 1 hour of edits a month. New pages and larger features are quoted separately at a fixed price. Includes hosting, security updates, a monthly visitor report and light monthly upkeep of your page titles, descriptions and keywords, adjusted as your business changes.",
- addons:[["Google Business profile setup","$150"],["Online booking or payments","$200"],["Extra page","$100"],["Monthly content","$199/mo"]],
- terms:"Every package works on phones and includes a map, links to your socials and Google profile, and two rounds of changes. You buy your domain and we connect it; hosting comes with a care plan. 50% deposit to start, 50% before your site goes live. Prices in US dollars.",
+ terms:"The website is a one-time price: 50% to start, 50% before your site goes live. The care plan is optional and you can cancel any time. You buy your domain and we connect it. Without the care plan, you use your own hosting account. Extra pages and larger features are quoted at a fixed price first. Booking and payment providers may charge their own fees. Prices in US dollars.",
  steps:[
   ["Free mockup","Send your details and I design a quick preview of your new homepage, free."],
-  ["Fixed quote","Pick a package. Pay a 50% deposit and we get started."],
+  ["Fixed quote","Your website is $399. Pay a 50% deposit and we get started."],
   ["We build it","I write, design and set everything up. You review it and ask for changes."],
   ["Go live","Pay the balance, we launch your site and I show you how it works."]
  ],
@@ -52,11 +47,12 @@ const DATA={
   ["Do I need to know anything technical?","No. We design and build everything, help with your text, and connect your domain for you. You just answer a few questions about your business."],
   ["Can you work with businesses outside my country?","Yes. ReneVoice works fully online by email and video call, with businesses anywhere."],
   ["What if I already have a website?","We can rebuild it so it's faster, easier to use on phones and better at turning visitors into customers."],
-  ["Do I need my own domain?","Yes, you buy your domain (usually around $10–20 a year) and we connect it for you. Hosting is included with a care plan."],
+  ["Do I need my own domain?","Yes, you buy your domain (usually around $10–20 a year) and we connect it for you. Hosting is included with the care plan."],
   ["Who owns the website?","You do. Once it's paid for, the site and its content are yours."],
-  ["What do the care plans cover?","Care Basic ($49/month) covers hosting, security updates and up to 2 small fixes a month. Care Plus ($149/month) keeps your site growing with your business: when your services, prices or goals change, we update your site and keep your SEO current, using your 1 hour of edits a month. It also includes hosting, security, a monthly visitor report and light upkeep of your page titles, descriptions and keywords. New pages and larger features are quoted separately at a fixed price. You can cancel either any time."],
-  ["The Starter package is one page. Is that enough?","For many local businesses, yes: one page can show what you do, your prices, reviews, a map and a contact form. You can add pages later for $100 each."],
-  ["When will the AI assistant and receptionist be ready?","They're in the works. Pick them in the form to join the waitlist and you'll hear first when they launch."]
+  ["What does the care plan cover?","It is optional and costs $49.99 a month. It covers edits and changes to your site (up to 1 hour a month), SEO, online booking or payments, your Google Business profile, monthly posts, hosting, security updates and a monthly visitor report. New pages and larger features are quoted separately at a fixed price. You can cancel any time."],
+  ["Do I have to take the care plan?","No. You can buy the website on its own for $399. It is still yours, and you use your own hosting account."],
+  ["The website is one page. Is that enough?","For many local businesses, yes: one page can show what you do, your prices, reviews, a map and a contact form. If you need more pages, we quote a fixed price first."],
+  ["When will the AI assistant and receptionist be ready?","We expect them in June 2027. Pick them in the form to join the waitlist and you'll hear first when they launch."]
  ],
  trades:["Hair salons","Barbers","Cafés","Plumbers","Nail studios","Dentists","Gyms","Florists","Electricians","Bakeries","Physios","Restaurants"]
 };
@@ -75,7 +71,7 @@ const FORM=`<form id="f" name="contact" method="POST" novalidate>
  <input type="hidden" name="form-name" value="contact">
  <div class="two"><label>Your name<input name="name" required autocomplete="name"></label><label>Business name<input name="business" required autocomplete="organization"></label></div>
  <div class="two"><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Current website, if any<input name="website" type="url" placeholder="https://"></label></div>
- <label>Interested in<select id="p" name="package"><option>Not sure yet</option><option>Starter · $320</option><option>Business · $849</option><option>Growth · $1,999</option><option>Care Basic · $49/month</option><option>Care Plus · $149/month</option><option>Redesign of my current site</option><option>SEO, copywriting or monthly content</option><option>AI assistant or receptionist (waitlist)</option></select></label>
+ <label>Interested in<select id="p" name="package"><option>Not sure yet</option><option>Website · $399</option><option>Website + care plan · $399 + $49.99/month</option><option>Care plan · $49.99/month</option><option>Redesign of my current site</option><option>AI assistant or receptionist (waitlist)</option></select></label>
  <label>What does your business do?<textarea name="message" rows="3"></textarea></label>
  <label class="hp" aria-hidden="true">Leave this empty<input name="bot-field" tabindex="-1" autocomplete="off"></label>
  <div class="fend"><button class="btn primary" type="submit" id="send">Send request</button><span class="fine">Your details are only used to reply to you.</span></div>
