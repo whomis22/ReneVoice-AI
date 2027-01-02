@@ -250,11 +250,6 @@ html,body{overflow-x:clip}
 
 .pc h3{font-family:Anton,sans-serif}
 /* about */
-.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:center}
-.port{aspect-ratio:4/5;border-radius:0;position:relative;overflow:hidden;background:radial-gradient(circle at 30% 20%,#2a241b,#0e0d0b 70%);box-shadow:inset 0 0 0 1px var(--line)}
-.port .mono{position:absolute;inset:0;display:grid;place-items:center;font-family:Anton;font-size:clamp(150px,17vw,250px);color:transparent;-webkit-text-stroke:2px var(--brass)}
-.port .cap{position:absolute;left:18px;right:18px;bottom:18px;padding:16px 18px;border-radius:0;background:rgba(255,255,255,.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:14px;color:#d6d6de}
-.port .cap b{display:block;color:#fff;font-size:17px}
 .quote{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(36px,4.2vw,64px);font-weight:400;line-height:1;margin-top:22px}
 .quote .w{color:#4a4338;transition:color .3s}
 .quote .w.lit{color:var(--tx)}
@@ -309,10 +304,9 @@ footer{padding:120px 0 40px;overflow:hidden}
 @media (max-width:1000px){
  .links,.nav .cta{display:none}.burger{display:block}
  .stage{height:480px}.d1 .screen{height:360px}.d2 .screen,.d3 .screen{height:220px}
- .proc,.about,.contact{grid-template-columns:1fr;gap:50px}
+ .proc,.contact{grid-template-columns:1fr;gap:50px}
  .proc .stick{position:static}
  .stats{grid-template-columns:1fr 1fr}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--line)}
- .port{max-width:420px;aspect-ratio:1}
 }
 @media (max-width:700px){
  body{font-size:16px}
@@ -416,7 +410,6 @@ footer{padding:120px 0 40px;overflow:hidden}
 
 <section class="pad" id="about" style="padding-top:60px">
  <div class="wrap about">
-  <div class="port rv"><span class="mono">YE</span><div class="cap"><b>Yana Elmi</b>Founder, ReneVoice AI</div></div>
   <div>
    <span class="kick">The founder</span>
    <p class="quote" id="quote"></p>
