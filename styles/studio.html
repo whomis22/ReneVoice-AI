@@ -270,7 +270,7 @@ details[open] .ans{grid-template-rows:1fr}
 details[open] .ans p{padding-bottom:28px}
 
 /* contact */
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:stretch}
 .contact .big{font-size:clamp(60px,8vw,128px)}
 .cl{list-style:none;padding:0;margin:40px 0 0;display:grid;gap:18px}
 .cl li{display:flex;justify-content:space-between;gap:20px;padding-bottom:18px;border-bottom:1px solid var(--line);font-size:16px}
@@ -281,6 +281,10 @@ details[open] .ans p{padding-bottom:28px}
 [hidden]{display:none!important}
 form{display:grid;gap:16px;margin-top:24px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+/* the form card is as tall as the contact details beside it; the message box takes up the spare height */
+.contact .fcard,.contact #fslot,.contact form{display:flex;flex-direction:column}
+.contact #fslot,.contact form,.contact label:has(textarea){flex:1 0 auto}
+.contact label:has(textarea){grid-template-rows:auto 1fr}
 label{display:grid;gap:8px;font-size:14px;color:#cfcfd8;font-weight:500}
 input,select,textarea{font:400 16px/1.4 "Inter Tight",sans-serif;color:#fff;background:#0b0a08;border:1px solid var(--line);border-radius:0;padding:14px 15px;width:100%;transition:border-color .3s,box-shadow .3s}
 select option{background:#171512}
